@@ -1,0 +1,16 @@
+
+=========== BILAN FINAL ===========
+  Alger-Bejaia         : 34/40 places occupees
+  Bejaia-Setif         : 38/40 places occupees
+  Setif-Alger          : 36/40 places occupees
+  Alger-Constantine    : 38/40 places occupees
+  Constantine-Bejaia   : 37/40 places occupees
+  billets vendus = 233 | annulations = 50 | places occupees = 183
+  demandes envoyees = 870 | demandes traitees = 870
+
+=========== VERIFICATIONS ===========
+  1. aucune place attribuee a deux clients ........ OK (conflits = 0)
+  2. vendus - annulations = places occupees ....... OK (233 - 50 = 183, occupees = 183)
+  3. aucun interblocage (tous les join retournes) . OK
+  4. journal.log : une ligne par operation ........ OK (870 lignes, 870 operations)
+  5. destruction mutex / semaphores / conditions .. OK (0 erreur(s))

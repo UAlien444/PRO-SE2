@@ -1,0 +1,870 @@
+[2026-11-28 17:56:20.223] Agence 1 | Guichet 1 | RESERVATION client 1003, Constantine-Bejaia : OK place 1
+[2026-11-28 17:56:20.223] Agence 1 | Guichet 3 | RESERVATION client 1002, Alger-Constantine : OK place 1
+[2026-11-28 17:56:20.223] Agence 1 | Guichet 4 | RESERVATION client 1001, Setif-Alger : OK place 1
+[2026-11-28 17:56:20.223] Agence 1 | Guichet 2 | RESERVATION client 1004, Setif-Alger : OK place 2
+[2026-11-28 17:56:20.223] Agence 2 | Guichet 4 | RESERVATION client 2001, Alger-Constantine : OK place 2
+[2026-11-28 17:56:20.223] Agence 2 | Guichet 2 | RESERVATION client 2003, Constantine-Bejaia : OK place 2
+[2026-11-28 17:56:20.224] Agence 2 | Guichet 1 | RESERVATION client 2004, Constantine-Bejaia : OK place 3
+[2026-11-28 17:56:20.224] Agence 2 | Guichet 3 | RESERVATION client 2002, Alger-Constantine : OK place 3
+[2026-11-28 17:56:20.224] Agence 2 | Guichet 2 | RESERVATION client 2006, Alger-Bejaia : OK place 1
+[2026-11-28 17:56:20.224] Agence 1 | Guichet 2 | RESERVATION client 1008, Bejaia-Setif : OK place 1
+[2026-11-28 17:56:20.224] Agence 3 | Guichet 2 | RESERVATION client 3003, Setif-Alger : OK place 3
+[2026-11-28 17:56:20.224] Agence 3 | Guichet 1 | RESERVATION client 3004, Setif-Alger : OK place 4
+[2026-11-28 17:56:20.224] Agence 3 | Guichet 4 | RESERVATION client 3001, Alger-Constantine : OK place 4
+[2026-11-28 17:56:20.224] Agence 2 | Guichet 1 | RESERVATION client 2007, Alger-Bejaia : OK place 2
+[2026-11-28 17:56:20.224] Agence 3 | Guichet 3 | RESERVATION client 3002, Constantine-Bejaia : OK place 4
+[2026-11-28 17:56:20.224] Agence 1 | Guichet 3 | RESERVATION client 1006, Constantine-Bejaia : OK place 5
+[2026-11-28 17:56:20.224] Agence 1 | Guichet 2 | RESERVATION client 1009, Alger-Bejaia : OK place 3
+[2026-11-28 17:56:20.225] Agence 1 | Guichet 4 | RESERVATION client 1007, Setif-Alger : OK place 5
+[2026-11-28 17:56:20.225] Agence 2 | Guichet 2 | RESERVATION client 2009, Alger-Constantine : OK place 5
+[2026-11-28 17:56:20.225] Agence 3 | Guichet 1 | RESERVATION client 3006, Bejaia-Setif : OK place 2
+[2026-11-28 17:56:20.225] Agence 3 | Guichet 2 | RESERVATION client 3005, Alger-Bejaia : OK place 4
+[2026-11-28 17:56:20.225] Agence 2 | Guichet 3 | RESERVATION client 2008, Setif-Alger : OK place 6
+[2026-11-28 17:56:20.225] Agence 3 | Guichet 4 | RESERVATION client 3007, Bejaia-Setif : OK place 3
+[2026-11-28 17:56:20.225] Agence 1 | Guichet 2 | RESERVATION client 1011, Constantine-Bejaia : OK place 6
+[2026-11-28 17:56:20.225] Agence 3 | Guichet 4 | RESERVATION client 3011, Bejaia-Setif : OK place 4
+[2026-11-28 17:56:20.225] Agence 2 | Guichet 2 | RESERVATION client 2011, Setif-Alger : OK place 7
+[2026-11-28 17:56:20.225] Agence 2 | Guichet 3 | RESERVATION client 2012, Alger-Constantine : OK place 6
+[2026-11-28 17:56:20.225] Agence 2 | Guichet 4 | RESERVATION client 2005, Constantine-Bejaia : OK place 7
+[2026-11-28 17:56:20.225] Agence 3 | Guichet 2 | RESERVATION client 3010, Alger-Bejaia : OK place 5
+[2026-11-28 17:56:20.226] Agence 2 | Guichet 1 | RESERVATION client 2010, Constantine-Bejaia : OK place 8
+[2026-11-28 17:56:20.226] Agence 1 | Guichet 2 | RESERVATION client 1013, Alger-Constantine : OK place 7
+[2026-11-28 17:56:20.226] Agence 1 | Guichet 3 | RESERVATION client 1010, Alger-Bejaia : OK place 6
+[2026-11-28 17:56:20.226] Agence 2 | Guichet 4 | RESERVATION client 2015, Setif-Alger : OK place 8
+[2026-11-28 17:56:20.226] Agence 2 | Guichet 3 | RESERVATION client 2014, Bejaia-Setif : OK place 5
+[2026-11-28 17:56:20.226] Agence 3 | Guichet 3 | RESERVATION client 3008, Alger-Bejaia : OK place 7
+[2026-11-28 17:56:20.226] Agence 3 | Guichet 4 | RESERVATION client 3012, Bejaia-Setif : OK place 6
+[2026-11-28 17:56:20.226] Agence 2 | Guichet 4 | RESERVATION client 2016, Setif-Alger : OK place 9
+[2026-11-28 17:56:20.226] Agence 1 | Guichet 4 | RESERVATION client 1012, Constantine-Bejaia : OK place 9
+[2026-11-28 17:56:20.226] Agence 1 | Guichet 2 | RESERVATION client 1014, Alger-Constantine : OK place 8
+[2026-11-28 17:56:20.226] Agence 2 | Guichet 2 | RESERVATION client 2013, Alger-Bejaia : OK place 8
+[2026-11-28 17:56:20.226] Agence 1 | Guichet 3 | RESERVATION client 1015, Bejaia-Setif : OK place 7
+[2026-11-28 17:56:20.226] Agence 3 | Guichet 4 | RESERVATION client 3015, Setif-Alger : OK place 10
+[2026-11-28 17:56:20.226] Agence 2 | Guichet 4 | RESERVATION client 2019, Alger-Constantine : OK place 9
+[2026-11-28 17:56:20.226] Agence 1 | Guichet 1 | RESERVATION client 1005, Constantine-Bejaia : OK place 10
+[2026-11-28 17:56:20.227] Agence 3 | Guichet 2 | RESERVATION client 3013, Alger-Bejaia : OK place 9
+[2026-11-28 17:56:20.227] Agence 3 | Guichet 1 | RESERVATION client 3009, Constantine-Bejaia : OK place 11
+[2026-11-28 17:56:20.227] Agence 1 | Guichet 1 | RESERVATION client 1019, Alger-Constantine : OK place 10
+[2026-11-28 17:56:20.227] Agence 2 | Guichet 2 | RESERVATION client 2021, Setif-Alger : OK place 11
+[2026-11-28 17:56:20.227] Agence 3 | Guichet 4 | RESERVATION client 3016, Bejaia-Setif : OK place 8
+[2026-11-28 17:56:20.227] Agence 1 | Guichet 4 | RESERVATION client 1016, Alger-Bejaia : OK place 10
+[2026-11-28 17:56:20.227] Agence 2 | Guichet 2 | RESERVATION client 2022, Constantine-Bejaia : OK place 12
+[2026-11-28 17:56:20.227] Agence 1 | Guichet 3 | RESERVATION client 1018, Alger-Constantine : OK place 11
+[2026-11-28 17:56:20.227] Agence 2 | Guichet 4 | RESERVATION client 2020, Bejaia-Setif : OK place 9
+[2026-11-28 17:56:20.228] Agence 1 | Guichet 2 | RESERVATION client 1017, Alger-Bejaia : OK place 11
+[2026-11-28 17:56:20.228] Agence 3 | Guichet 3 | RESERVATION client 3014, Constantine-Bejaia : OK place 13
+[2026-11-28 17:56:20.228] Agence 2 | Guichet 3 | RESERVATION client 2018, Bejaia-Setif : OK place 10
+[2026-11-28 17:56:20.228] Agence 1 | Guichet 4 | RESERVATION client 1021, Alger-Constantine : OK place 12
+[2026-11-28 17:56:20.228] Agence 2 | Guichet 4 | RESERVATION client 2024, Alger-Constantine : OK place 13
+[2026-11-28 17:56:20.228] Agence 1 | Guichet 1 | RESERVATION client 1020, Bejaia-Setif : OK place 11
+[2026-11-28 17:56:20.228] Agence 3 | Guichet 4 | RESERVATION client 3019, Alger-Bejaia : OK place 12
+[2026-11-28 17:56:20.228] Agence 2 | Guichet 3 | RESERVATION client 2025, Setif-Alger : OK place 12
+[2026-11-28 17:56:20.228] Agence 2 | Guichet 1 | RESERVATION client 2017, Constantine-Bejaia : OK place 14
+[2026-11-28 17:56:20.228] Agence 1 | Guichet 4 | RESERVATION client 1024, Setif-Alger : OK place 13
+[2026-11-28 17:56:20.228] Agence 3 | Guichet 1 | RESERVATION client 3018, Constantine-Bejaia : OK place 15
+[2026-11-28 17:56:20.228] Agence 3 | Guichet 2 | RESERVATION client 3017, Alger-Bejaia : OK place 13
+[2026-11-28 17:56:20.228] Agence 3 | Guichet 3 | RESERVATION client 3020, Alger-Constantine : OK place 14
+[2026-11-28 17:56:20.228] Agence 3 | Guichet 4 | RESERVATION client 3021, Bejaia-Setif : OK place 12
+[2026-11-28 17:56:20.229] Agence 1 | Guichet 3 | RESERVATION client 1022, Bejaia-Setif : OK place 13
+[2026-11-28 17:56:20.229] Agence 2 | Guichet 3 | RESERVATION client 2027, Alger-Constantine : OK place 15
+[2026-11-28 17:56:20.229] Agence 3 | Guichet 3 | RESERVATION client 3024, Setif-Alger : OK place 14
+[2026-11-28 17:56:20.229] Agence 1 | Guichet 2 | RESERVATION client 1023, Alger-Bejaia : OK place 14
+[2026-11-28 17:56:20.229] Agence 3 | Guichet 2 | RESERVATION client 3023, Alger-Constantine : OK place 16
+[2026-11-28 17:56:20.229] Agence 1 | Guichet 1 | RESERVATION client 1025, Alger-Bejaia : OK place 15
+[2026-11-28 17:56:20.229] Agence 2 | Guichet 2 | RESERVATION client 2023, Bejaia-Setif : OK place 14
+[2026-11-28 17:56:20.229] Agence 3 | Guichet 3 | RESERVATION client 3026, Setif-Alger : OK place 15
+[2026-11-28 17:56:20.230] Agence 1 | Guichet 2 | RESERVATION client 1028, Setif-Alger : OK place 16
+[2026-11-28 17:56:20.230] Agence 2 | Guichet 4 | RESERVATION client 2026, Alger-Bejaia : OK place 16
+[2026-11-28 17:56:20.230] Agence 3 | Guichet 4 | RESERVATION client 3025, Alger-Constantine : OK place 17
+[2026-11-28 17:56:20.230] Agence 3 | Guichet 3 | RESERVATION client 3027, Bejaia-Setif : OK place 15
+[2026-11-28 17:56:20.230] Agence 1 | Guichet 1 | RESERVATION client 1029, Bejaia-Setif : OK place 16
+[2026-11-28 17:56:20.230] Agence 3 | Guichet 1 | RESERVATION client 3022, Alger-Bejaia : OK place 17
+[2026-11-28 17:56:20.230] Agence 3 | Guichet 3 | RESERVATION client 3030, Alger-Constantine : OK place 18
+[2026-11-28 17:56:20.230] Agence 2 | Guichet 4 | RESERVATION client 2031, Setif-Alger : OK place 17
+[2026-11-28 17:56:20.230] Agence 3 | Guichet 4 | RESERVATION client 3029, Setif-Alger : OK place 18
+[2026-11-28 17:56:20.230] Agence 1 | Guichet 4 | RESERVATION client 1026, Alger-Bejaia : OK place 18
+[2026-11-28 17:56:20.230] Agence 3 | Guichet 2 | RESERVATION client 3028, Alger-Constantine : OK place 19
+[2026-11-28 17:56:20.230] Agence 3 | Guichet 1 | RESERVATION client 3031, Bejaia-Setif : OK place 17
+[2026-11-28 17:56:20.231] Agence 1 | Guichet 3 | RESERVATION client 1027, Alger-Constantine : OK place 20
+[2026-11-28 17:56:20.231] Agence 2 | Guichet 1 | RESERVATION client 2028, Bejaia-Setif : OK place 18
+[2026-11-28 17:56:20.231] Agence 2 | Guichet 3 | RESERVATION client 2029, Alger-Bejaia : OK place 19
+[2026-11-28 17:56:20.231] Agence 1 | Guichet 4 | RESERVATION client 1032, Constantine-Bejaia : OK place 16
+[2026-11-28 17:56:20.231] Agence 3 | Guichet 3 | RESERVATION client 3032, Bejaia-Setif : OK place 19
+[2026-11-28 17:56:20.231] Agence 3 | Guichet 4 | RESERVATION client 3033, Constantine-Bejaia : OK place 17
+[2026-11-28 17:56:20.231] Agence 2 | Guichet 3 | RESERVATION client 2034, Alger-Bejaia : OK place 20
+[2026-11-28 17:56:20.231] Agence 2 | Guichet 1 | RESERVATION client 2033, Alger-Constantine : OK place 21
+[2026-11-28 17:56:20.231] Agence 1 | Guichet 3 | RESERVATION client 1033, Setif-Alger : OK place 19
+[2026-11-28 17:56:20.232] Agence 1 | Guichet 2 | RESERVATION client 1030, Alger-Bejaia : OK place 21
+[2026-11-28 17:56:20.232] Agence 2 | Guichet 3 | RESERVATION client 2035, Alger-Constantine : OK place 22
+[2026-11-28 17:56:20.232] Agence 1 | Guichet 3 | RESERVATION client 1035, Setif-Alger : OK place 20
+[2026-11-28 17:56:20.232] Agence 3 | Guichet 4 | RESERVATION client 3036, Bejaia-Setif : OK place 20
+[2026-11-28 17:56:20.232] Agence 3 | Guichet 2 | RESERVATION client 3034, Bejaia-Setif : OK place 21
+[2026-11-28 17:56:20.232] Agence 2 | Guichet 1 | RESERVATION client 2036, Setif-Alger : OK place 21
+[2026-11-28 17:56:20.232] Agence 1 | Guichet 1 | RESERVATION client 1031, Alger-Bejaia : OK place 22
+[2026-11-28 17:56:20.232] Agence 3 | Guichet 4 | RESERVATION client 3038, Alger-Constantine : OK place 23
+[2026-11-28 17:56:20.232] Agence 2 | Guichet 3 | RESERVATION client 2037, Constantine-Bejaia : OK place 18
+[2026-11-28 17:56:20.232] Agence 3 | Guichet 1 | RESERVATION client 3035, Bejaia-Setif : OK place 22
+[2026-11-28 17:56:20.232] Agence 1 | Guichet 3 | RESERVATION client 1037, Constantine-Bejaia : OK place 19
+[2026-11-28 17:56:20.232] Agence 2 | Guichet 2 | RESERVATION client 2030, Alger-Bejaia : OK place 23
+[2026-11-28 17:56:20.232] Agence 2 | Guichet 3 | RESERVATION client 2039, Alger-Constantine : OK place 24
+[2026-11-28 17:56:20.232] Agence 2 | Guichet 1 | RESERVATION client 2038, Setif-Alger : OK place 22
+[2026-11-28 17:56:20.233] Agence 1 | Guichet 2 | RESERVATION client 1036, Alger-Constantine : OK place 25
+[2026-11-28 17:56:20.233] Agence 3 | Guichet 4 | RESERVATION client 3040, Constantine-Bejaia : OK place 20
+[2026-11-28 17:56:20.233] Agence 2 | Guichet 4 | RESERVATION client 2032, Bejaia-Setif : OK place 23
+[2026-11-28 17:56:20.233] Agence 3 | Guichet 3 | RESERVATION client 3037, Setif-Alger : OK place 23
+[2026-11-28 17:56:20.233] Agence 2 | Guichet 2 | RESERVATION client 2040, Alger-Bejaia : OK place 24
+[2026-11-28 17:56:20.233] Agence 1 | Guichet 3 | RESERVATION client 1039, Alger-Bejaia : OK place 25
+[2026-11-28 17:56:20.233] Agence 1 | Guichet 1 | RESERVATION client 1038, Setif-Alger : OK place 24
+[2026-11-28 17:56:20.233] Agence 2 | Guichet 3 | RESERVATION client 2041, Bejaia-Setif : OK place 24
+[2026-11-28 17:56:20.233] Agence 3 | Guichet 2 | RESERVATION client 3039, Alger-Constantine : OK place 26
+[2026-11-28 17:56:20.233] Agence 2 | Guichet 4 | RESERVATION client 2043, Constantine-Bejaia : OK place 21
+[2026-11-28 17:56:20.233] Agence 2 | Guichet 2 | RESERVATION client 2044, Alger-Constantine : OK place 27
+[2026-11-28 17:56:20.233] Agence 2 | Guichet 4 | RESERVATION client 2046, Constantine-Bejaia : OK place 22
+[2026-11-28 17:56:20.233] Agence 2 | Guichet 3 | RESERVATION client 2045, Bejaia-Setif : OK place 25
+[2026-11-28 17:56:20.233] Agence 3 | Guichet 2 | RESERVATION client 3044, Alger-Bejaia : OK place 26
+[2026-11-28 17:56:20.233] Agence 1 | Guichet 4 | RESERVATION client 1034, Setif-Alger : OK place 25
+[2026-11-28 17:56:20.234] Agence 1 | Guichet 2 | RESERVATION client 1040, Setif-Alger : OK place 26
+[2026-11-28 17:56:20.234] Agence 3 | Guichet 3 | RESERVATION client 3043, Alger-Bejaia : OK place 27
+[2026-11-28 17:56:20.234] Agence 1 | Guichet 4 | RESERVATION client 1043, Constantine-Bejaia : OK place 23
+[2026-11-28 17:56:20.234] Agence 2 | Guichet 2 | RESERVATION client 2047, Alger-Constantine : OK place 28
+[2026-11-28 17:56:20.234] Agence 3 | Guichet 2 | RESERVATION client 3045, Bejaia-Setif : OK place 26
+[2026-11-28 17:56:20.234] Agence 3 | Guichet 4 | RESERVATION client 3042, Setif-Alger : OK place 27
+[2026-11-28 17:56:20.234] Agence 2 | Guichet 1 | RESERVATION client 2042, Alger-Bejaia : OK place 28
+[2026-11-28 17:56:20.234] Agence 3 | Guichet 1 | RESERVATION client 3041, Bejaia-Setif : OK place 27
+[2026-11-28 17:56:20.234] Agence 1 | Guichet 2 | RESERVATION client 1045, Constantine-Bejaia : OK place 24
+[2026-11-28 17:56:20.234] Agence 2 | Guichet 4 | RESERVATION client 2048, Alger-Constantine : OK place 29
+[2026-11-28 17:56:20.235] Agence 1 | Guichet 2 | RESERVATION client 1046, Constantine-Bejaia : OK place 25
+[2026-11-28 17:56:20.235] Agence 1 | Guichet 3 | RESERVATION client 1041, Alger-Bejaia : OK place 29
+[2026-11-28 17:56:20.235] Agence 2 | Guichet 4 | RESERVATION client 2052, Bejaia-Setif : OK place 28
+[2026-11-28 17:56:20.235] Agence 1 | Guichet 1 | RESERVATION client 1042, Setif-Alger : OK place 28
+[2026-11-28 17:56:20.235] Agence 2 | Guichet 3 | RESERVATION client 2049, Alger-Constantine : OK place 30
+[2026-11-28 17:56:20.235] Agence 2 | Guichet 1 | RESERVATION client 2051, Setif-Alger : OK place 29
+[2026-11-28 17:56:20.235] Agence 3 | Guichet 2 | RESERVATION client 3047, Bejaia-Setif : OK place 29
+[2026-11-28 17:56:20.235] Agence 3 | Guichet 3 | RESERVATION client 3046, Alger-Constantine : OK place 31
+[2026-11-28 17:56:20.235] Agence 2 | Guichet 2 | RESERVATION client 2050, Alger-Bejaia : OK place 30
+[2026-11-28 17:56:20.235] Agence 2 | Guichet 4 | RESERVATION client 2053, Constantine-Bejaia : OK place 26
+[2026-11-28 17:56:20.235] Agence 3 | Guichet 2 | RESERVATION client 3050, Alger-Bejaia : OK place 31
+[2026-11-28 17:56:20.235] Agence 1 | Guichet 4 | RESERVATION client 1044, Bejaia-Setif : OK place 30
+[2026-11-28 17:56:20.235] Agence 2 | Guichet 4 | RESERVATION client 2057, Constantine-Bejaia : OK place 27
+[2026-11-28 17:56:20.235] Agence 3 | Guichet 3 | RESERVATION client 3051, Alger-Constantine : OK place 32
+[2026-11-28 17:56:20.236] Agence 1 | Guichet 1 | RESERVATION client 1049, Alger-Constantine : OK place 33
+[2026-11-28 17:56:20.236] Agence 1 | Guichet 2 | RESERVATION client 1047, Bejaia-Setif : OK place 31
+[2026-11-28 17:56:20.236] Agence 2 | Guichet 4 | RESERVATION client 2058, Constantine-Bejaia : OK place 28
+[2026-11-28 17:56:20.236] Agence 3 | Guichet 3 | RESERVATION client 3053, Alger-Bejaia : OK place 32
+[2026-11-28 17:56:20.236] Agence 3 | Guichet 2 | RESERVATION client 3052, Setif-Alger : OK place 30
+[2026-11-28 17:56:20.236] Agence 2 | Guichet 1 | RESERVATION client 2055, Constantine-Bejaia : OK place 29
+[2026-11-28 17:56:20.236] Agence 1 | Guichet 1 | RESERVATION client 1051, Alger-Bejaia : OK place 33
+[2026-11-28 17:56:20.236] Agence 3 | Guichet 3 | RESERVATION client 3054, Setif-Alger : OK place 31
+[2026-11-28 17:56:20.236] Agence 1 | Guichet 2 | RESERVATION client 1052, Bejaia-Setif : OK place 32
+[2026-11-28 17:56:20.236] Agence 2 | Guichet 3 | RESERVATION client 2054, Alger-Constantine : OK place 34
+[2026-11-28 17:56:20.236] Agence 3 | Guichet 2 | RESERVATION client 3055, Setif-Alger : OK place 32
+[2026-11-28 17:56:20.236] Agence 3 | Guichet 1 | RESERVATION client 3049, Constantine-Bejaia : OK place 30
+[2026-11-28 17:56:20.236] Agence 2 | Guichet 2 | RESERVATION client 2056, Bejaia-Setif : OK place 33
+[2026-11-28 17:56:20.236] Agence 1 | Guichet 1 | RESERVATION client 1053, Alger-Bejaia : OK place 34
+[2026-11-28 17:56:20.236] Agence 1 | Guichet 3 | RESERVATION client 1048, Alger-Constantine : OK place 35
+[2026-11-28 17:56:20.237] Agence 2 | Guichet 4 | RESERVATION client 2059, Bejaia-Setif : OK place 34
+[2026-11-28 17:56:20.237] Agence 2 | Guichet 2 | RESERVATION client 2062, Alger-Constantine : OK place 36
+[2026-11-28 17:56:20.237] Agence 1 | Guichet 3 | RESERVATION client 1056, Alger-Bejaia : OK place 35
+[2026-11-28 17:56:20.237] Agence 3 | Guichet 1 | RESERVATION client 3058, Constantine-Bejaia : OK place 31
+[2026-11-28 17:56:20.237] Agence 3 | Guichet 2 | RESERVATION client 3057, Setif-Alger : OK place 33
+[2026-11-28 17:56:20.237] Agence 2 | Guichet 1 | RESERVATION client 2060, Alger-Bejaia : OK place 36
+[2026-11-28 17:56:20.237] Agence 3 | Guichet 4 | RESERVATION client 3048, Constantine-Bejaia : OK place 32
+[2026-11-28 17:56:20.237] Agence 2 | Guichet 4 | RESERVATION client 2063, Setif-Alger : OK place 34
+[2026-11-28 17:56:20.237] Agence 1 | Guichet 1 | RESERVATION client 1055, Alger-Constantine : OK place 37
+[2026-11-28 17:56:20.238] Agence 1 | Guichet 2 | RESERVATION client 1054, Alger-Bejaia : OK place 37
+[2026-11-28 17:56:20.238] Agence 1 | Guichet 3 | RESERVATION client 1057, Alger-Constantine : OK place 38
+[2026-11-28 17:56:20.238] Agence 1 | Guichet 1 | RESERVATION client 1058, Bejaia-Setif : OK place 35
+[2026-11-28 17:56:20.238] Agence 1 | Guichet 4 | RESERVATION client 1050, Constantine-Bejaia : OK place 33
+[2026-11-28 17:56:20.238] Agence 1 | Guichet 1 | RESERVATION client 1061, Constantine-Bejaia : OK place 34
+[2026-11-28 17:56:20.238] Agence 3 | Guichet 1 | RESERVATION client 3059, Alger-Constantine : OK place 39
+[2026-11-28 17:56:20.238] Agence 1 | Guichet 2 | RESERVATION client 1059, Bejaia-Setif : OK place 36
+[2026-11-28 17:56:20.238] Agence 2 | Guichet 3 | RESERVATION client 2061, Alger-Bejaia : OK place 38
+[2026-11-28 17:56:20.238] Agence 3 | Guichet 3 | RESERVATION client 3056, Alger-Bejaia : OK place 39
+[2026-11-28 17:56:20.238] Agence 2 | Guichet 1 | RESERVATION client 2065, Alger-Constantine : OK place 40
+[2026-11-28 17:56:20.238] Agence 1 | Guichet 3 | RESERVATION client 1060, Bejaia-Setif : OK place 37
+[2026-11-28 17:56:20.238] Agence 3 | Guichet 4 | RESERVATION client 3061, Alger-Constantine : ECHEC trajet complet
+[2026-11-28 17:56:20.238] Agence 2 | Guichet 4 | RESERVATION client 2066, Alger-Constantine : ECHEC trajet complet
+[2026-11-28 17:56:20.238] Agence 1 | Guichet 1 | RESERVATION client 1063, Setif-Alger : OK place 35
+[2026-11-28 17:56:20.239] Agence 1 | Guichet 2 | RESERVATION client 1064, Setif-Alger : OK place 36
+[2026-11-28 17:56:20.239] Agence 1 | Guichet 2 | RESERVATION client 1067, Alger-Constantine : ECHEC trajet complet
+[2026-11-28 17:56:20.239] Agence 2 | Guichet 2 | RESERVATION client 2064, Alger-Bejaia : OK place 40
+[2026-11-28 17:56:20.239] Agence 2 | Guichet 2 | RESERVATION client 2070, Alger-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.239] Agence 2 | Guichet 2 | RESERVATION client 2071, Alger-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.239] Agence 3 | Guichet 4 | RESERVATION client 3064, Bejaia-Setif : OK place 38
+[2026-11-28 17:56:20.239] Agence 3 | Guichet 2 | RESERVATION client 3060, Alger-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.239] Agence 1 | Guichet 4 | RESERVATION client 1062, Alger-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.239] Agence 1 | Guichet 4 | RESERVATION client 1069, Alger-Constantine : ECHEC trajet complet
+[2026-11-28 17:56:20.239] Agence 1 | Guichet 4 | RESERVATION client 1070, Alger-Constantine : ECHEC trajet complet
+[2026-11-28 17:56:20.239] Agence 3 | Guichet 1 | RESERVATION client 3062, Alger-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.239] Agence 3 | Guichet 1 | RESERVATION client 3067, Alger-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.239] Agence 1 | Guichet 3 | RESERVATION client 1065, Alger-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.239] Agence 1 | Guichet 3 | RESERVATION client 1072, Alger-Constantine : ECHEC trajet complet
+[2026-11-28 17:56:20.239] Agence 1 | Guichet 3 | RESERVATION client 1073, Alger-Constantine : ECHEC trajet complet
+[2026-11-28 17:56:20.239] Agence 1 | Guichet 3 | RESERVATION client 1074, Alger-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.239] Agence 1 | Guichet 3 | RESERVATION client 1075, Alger-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.239] Agence 2 | Guichet 1 | RESERVATION client 2068, Bejaia-Setif : OK place 39
+[2026-11-28 17:56:20.239] Agence 3 | Guichet 1 | RESERVATION client 3068, Constantine-Bejaia : OK place 35
+[2026-11-28 17:56:20.239] Agence 2 | Guichet 2 | RESERVATION client 2072, Setif-Alger : OK place 37
+[2026-11-28 17:56:20.239] Agence 2 | Guichet 2 | RESERVATION client 2074, Alger-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 1 | Guichet 3 | RESERVATION client 1076, Constantine-Bejaia : OK place 36
+[2026-11-28 17:56:20.240] Agence 1 | Guichet 3 | RESERVATION client 1077, Alger-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 2 | Guichet 2 | RESERVATION client 2075, Setif-Alger : OK place 38
+[2026-11-28 17:56:20.240] Agence 3 | Guichet 1 | RESERVATION client 3069, Bejaia-Setif : OK place 40
+[2026-11-28 17:56:20.240] Agence 1 | Guichet 1 | RESERVATION client 1066, Bejaia-Setif : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 1 | Guichet 2 | RESERVATION client 1068, Bejaia-Setif : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 2 | Guichet 4 | RESERVATION client 2069, Bejaia-Setif : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 1 | Guichet 2 | RESERVATION client 1080, Alger-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 1 | Guichet 3 | RESERVATION client 1078, Constantine-Bejaia : OK place 37
+[2026-11-28 17:56:20.240] Agence 1 | Guichet 3 | RESERVATION client 1082, Alger-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 2 | Guichet 2 | RESERVATION client 2076, Setif-Alger : OK place 39
+[2026-11-28 17:56:20.240] Agence 2 | Guichet 2 | RESERVATION client 2078, Alger-Constantine : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 2 | Guichet 3 | RESERVATION client 2067, Setif-Alger : OK place 40
+[2026-11-28 17:56:20.240] Agence 2 | Guichet 3 | RESERVATION client 2080, Alger-Constantine : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 2 | Guichet 3 | RESERVATION client 2081, Setif-Alger : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 2 | Guichet 3 | RESERVATION client 2082, Alger-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 2 | Guichet 3 | RESERVATION client 2083, Alger-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 2 | Guichet 3 | RESERVATION client 2084, Alger-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 1 | Guichet 3 | RESERVATION client 1083, Constantine-Bejaia : OK place 38
+[2026-11-28 17:56:20.240] Agence 1 | Guichet 3 | RESERVATION client 1084, Alger-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 1 | Guichet 3 | RESERVATION client 1085, Setif-Alger : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 1 | Guichet 3 | RESERVATION client 1086, Alger-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 1 | Guichet 3 | RESERVATION client 1087, Bejaia-Setif : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 1 | Guichet 3 | RESERVATION client 1088, Alger-Constantine : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 1 | Guichet 3 | RESERVATION client 1089, Setif-Alger : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 1 | Guichet 3 | RESERVATION client 1090, Bejaia-Setif : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 3 | Guichet 2 | RESERVATION client 3066, Setif-Alger : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 3 | Guichet 2 | RESERVATION client 3071, Alger-Constantine : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 3 | Guichet 2 | RESERVATION client 3072, Alger-Constantine : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 3 | Guichet 2 | RESERVATION client 3073, Bejaia-Setif : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 1 | Guichet 4 | RESERVATION client 1071, Setif-Alger : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 2 | Guichet 1 | RESERVATION client 2073, Setif-Alger : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 3 | Guichet 3 | RESERVATION client 3063, Setif-Alger : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 3 | Guichet 4 | RESERVATION client 3065, Setif-Alger : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 1 | Guichet 1 | RESERVATION client 1079, Setif-Alger : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 1 | Guichet 1 | RESERVATION client 1093, Alger-Constantine : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 3 | Guichet 1 | RESERVATION client 3070, Setif-Alger : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 3 | Guichet 4 | RESERVATION client 3076, Alger-Constantine : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 3 | Guichet 4 | RESERVATION client 3077, Bejaia-Setif : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 3 | Guichet 4 | RESERVATION client 3078, Bejaia-Setif : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 3 | Guichet 4 | RESERVATION client 3079, Setif-Alger : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 3 | Guichet 4 | RESERVATION client 3080, Setif-Alger : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 3 | Guichet 4 | RESERVATION client 3081, Setif-Alger : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 3 | Guichet 4 | RESERVATION client 3082, Alger-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 3 | Guichet 4 | RESERVATION client 3083, Bejaia-Setif : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 2 | Guichet 1 | RESERVATION client 2086, Alger-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 2 | Guichet 1 | RESERVATION client 2087, Setif-Alger : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 2 | Guichet 1 | RESERVATION client 2088, Bejaia-Setif : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 2 | Guichet 1 | RESERVATION client 2089, Alger-Constantine : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 2 | Guichet 1 | RESERVATION client 2090, Alger-Constantine : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 2 | Guichet 1 | RESERVATION client 2091, Alger-Constantine : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 2 | Guichet 1 | RESERVATION client 2092, Setif-Alger : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 2 | Guichet 1 | RESERVATION client 2093, Bejaia-Setif : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 2 | Guichet 1 | RESERVATION client 2094, Bejaia-Setif : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 3 | Guichet 3 | RESERVATION client 3075, Setif-Alger : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 2 | Guichet 2 | RESERVATION client 2079, Setif-Alger : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 3 | Guichet 1 | RESERVATION client 3084, Alger-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 3 | Guichet 3 | RESERVATION client 3086, Alger-Constantine : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 3 | Guichet 4 | RESERVATION client 3088, Bejaia-Setif : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 3 | Guichet 4 | RESERVATION client 3089, Bejaia-Setif : ECHEC trajet complet
+[2026-11-28 17:56:20.240] Agence 3 | Guichet 4 | RESERVATION client 3090, Setif-Alger : ECHEC trajet complet
+[2026-11-28 17:56:20.241] Agence 1 | Guichet 3 | RESERVATION client 1091, Constantine-Bejaia : OK place 39
+[2026-11-28 17:56:20.241] Agence 1 | Guichet 3 | RESERVATION client 1095, Bejaia-Setif : ECHEC trajet complet
+[2026-11-28 17:56:20.241] Agence 1 | Guichet 3 | RESERVATION client 1096, Alger-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.241] Agence 2 | Guichet 4 | RESERVATION client 2077, Constantine-Bejaia : OK place 40
+[2026-11-28 17:56:20.241] Agence 2 | Guichet 3 | RESERVATION client 2085, Constantine-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.241] Agence 2 | Guichet 4 | RESERVATION client 2097, Setif-Alger : ECHEC trajet complet
+[2026-11-28 17:56:20.241] Agence 2 | Guichet 4 | RESERVATION client 2098, Alger-Constantine : ECHEC trajet complet
+[2026-11-28 17:56:20.241] Agence 2 | Guichet 4 | RESERVATION client 2099, Setif-Alger : ECHEC trajet complet
+[2026-11-28 17:56:20.241] Agence 2 | Guichet 4 | RESERVATION client 2100, Bejaia-Setif : ECHEC trajet complet
+[2026-11-28 17:56:20.241] Agence 3 | Guichet 2 | RESERVATION client 3074, Constantine-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.241] Agence 3 | Guichet 2 | RESERVATION client 3092, Constantine-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.241] Agence 1 | Guichet 2 | RESERVATION client 1081, Constantine-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.241] Agence 1 | Guichet 4 | RESERVATION client 1092, Constantine-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.241] Agence 1 | Guichet 4 | RESERVATION client 1099, Alger-Constantine : ECHEC trajet complet
+[2026-11-28 17:56:20.241] Agence 1 | Guichet 1 | RESERVATION client 1094, Constantine-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.241] Agence 2 | Guichet 2 | RESERVATION client 2095, Constantine-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.241] Agence 3 | Guichet 1 | RESERVATION client 3085, Constantine-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.241] Agence 3 | Guichet 3 | RESERVATION client 3087, Constantine-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.241] Agence 3 | Guichet 4 | RESERVATION client 3091, Constantine-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.241] Agence 2 | Guichet 1 | RESERVATION client 2096, Constantine-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.241] Agence 3 | Guichet 3 | RESERVATION client 3094, Constantine-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.241] Agence 3 | Guichet 1 | RESERVATION client 3096, Alger-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.241] Agence 1 | Guichet 3 | RESERVATION client 1097, Constantine-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.241] Agence 3 | Guichet 4 | RESERVATION client 3098, Alger-Constantine : ECHEC trajet complet
+[2026-11-28 17:56:20.241] Agence 3 | Guichet 4 | RESERVATION client 3099, Alger-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.241] Agence 1 | Guichet 1 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.241] Agence 2 | Guichet 3 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.241] Agence 1 | Guichet 2 | RESERVATION client 1098, Bejaia-Setif : ECHEC trajet complet
+[2026-11-28 17:56:20.241] Agence 3 | Guichet 4 | RESERVATION client 3100, Constantine-Bejaia : ECHEC trajet complet
+[2026-11-28 17:56:20.241] Agence 2 | Guichet 1 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.241] Agence 3 | Guichet 4 | CONSULTATION Alger-Bejaia : 0 places libres
+[2026-11-28 17:56:20.241] Agence 1 | Guichet 2 | CONSULTATION Alger-Constantine : 0 places libres
+[2026-11-28 17:56:20.241] Agence 2 | Guichet 2 | ALLER-RETOUR client 2507, Bejaia-Setif / Alger-Constantine : ECHEC places insuffisantes
+[2026-11-28 17:56:20.241] Agence 1 | Guichet 1 | CONSULTATION Alger-Bejaia : 0 places libres
+[2026-11-28 17:56:20.241] Agence 2 | Guichet 4 | ANNULATION client 2016, Setif-Alger : OK place 9 liberee
+[2026-11-28 17:56:20.241] Agence 3 | Guichet 3 | RESERVATION client 3095, Bejaia-Setif : ECHEC trajet complet
+[2026-11-28 17:56:20.241] Agence 3 | Guichet 1 | RESERVATION client 3097, Bejaia-Setif : ECHEC trajet complet
+[2026-11-28 17:56:20.242] Agence 1 | Guichet 1 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.242] Agence 1 | Guichet 3 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.242] Agence 2 | Guichet 3 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.242] Agence 3 | Guichet 1 | CONSULTATION Alger-Constantine : 0 places libres
+[2026-11-28 17:56:20.242] Agence 1 | Guichet 2 | CONSULTATION Alger-Constantine : 0 places libres
+[2026-11-28 17:56:20.242] Agence 2 | Guichet 4 | CONSULTATION Alger-Bejaia : 0 places libres
+[2026-11-28 17:56:20.242] Agence 3 | Guichet 3 | CONSULTATION Alger-Bejaia : 0 places libres
+[2026-11-28 17:56:20.242] Agence 3 | Guichet 2 | RESERVATION client 3093, Setif-Alger : OK place 9
+[2026-11-28 17:56:20.242] Agence 2 | Guichet 3 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.242] Agence 1 | Guichet 3 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.242] Agence 1 | Guichet 4 | RESERVATION client 1100, Setif-Alger : ECHEC trajet complet
+[2026-11-28 17:56:20.242] Agence 2 | Guichet 4 | ANNULATION client 2012, Alger-Constantine : OK place 6 liberee
+[2026-11-28 17:56:20.242] Agence 2 | Guichet 3 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.242] Agence 3 | Guichet 2 | CONSULTATION Alger-Constantine : 1 places libres
+[2026-11-28 17:56:20.242] Agence 3 | Guichet 4 | ANNULATION client 3004, Setif-Alger : OK place 4 liberee
+[2026-11-28 17:56:20.242] Agence 2 | Guichet 3 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.242] Agence 2 | Guichet 4 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.242] Agence 3 | Guichet 2 | CONSULTATION Alger-Constantine : 1 places libres
+[2026-11-28 17:56:20.242] Agence 3 | Guichet 4 | CONSULTATION Alger-Bejaia : 0 places libres
+[2026-11-28 17:56:20.242] Agence 1 | Guichet 3 | ANNULATION client 1012, Constantine-Bejaia : OK place 9 liberee
+[2026-11-28 17:56:20.243] Agence 3 | Guichet 4 | ANNULATION client 3011, Bejaia-Setif : OK place 4 liberee
+[2026-11-28 17:56:20.243] Agence 2 | Guichet 1 | ALLER-RETOUR client 2504, Setif-Alger / Constantine-Bejaia : OK
+[2026-11-28 17:56:20.243] Agence 2 | Guichet 3 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.243] Agence 1 | Guichet 1 | CONSULTATION Setif-Alger : 0 places libres
+[2026-11-28 17:56:20.243] Agence 3 | Guichet 2 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.243] Agence 1 | Guichet 3 | CONSULTATION Setif-Alger : 0 places libres
+[2026-11-28 17:56:20.243] Agence 3 | Guichet 1 | CONSULTATION Setif-Alger : 0 places libres
+[2026-11-28 17:56:20.243] Agence 1 | Guichet 2 | CONSULTATION Setif-Alger : 0 places libres
+[2026-11-28 17:56:20.243] Agence 3 | Guichet 4 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.243] Agence 2 | Guichet 4 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.243] Agence 2 | Guichet 2 | CONSULTATION Setif-Alger : 0 places libres
+[2026-11-28 17:56:20.243] Agence 2 | Guichet 1 | CONSULTATION Bejaia-Setif : 1 places libres
+[2026-11-28 17:56:20.243] Agence 3 | Guichet 3 | CONSULTATION Setif-Alger : 0 places libres
+[2026-11-28 17:56:20.243] Agence 1 | Guichet 4 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.243] Agence 3 | Guichet 3 | CONSULTATION Alger-Bejaia : 0 places libres
+[2026-11-28 17:56:20.243] Agence 2 | Guichet 1 | CONSULTATION Setif-Alger : 0 places libres
+[2026-11-28 17:56:20.243] Agence 1 | Guichet 2 | CONSULTATION Alger-Bejaia : 0 places libres
+[2026-11-28 17:56:20.243] Agence 2 | Guichet 2 | CONSULTATION Bejaia-Setif : 1 places libres
+[2026-11-28 17:56:20.243] Agence 1 | Guichet 4 | CONSULTATION Alger-Constantine : 1 places libres
+[2026-11-28 17:56:20.243] Agence 3 | Guichet 1 | CONSULTATION Setif-Alger : 0 places libres
+[2026-11-28 17:56:20.243] Agence 3 | Guichet 4 | CONSULTATION Setif-Alger : 0 places libres
+[2026-11-28 17:56:20.243] Agence 2 | Guichet 4 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.243] Agence 1 | Guichet 3 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.243] Agence 1 | Guichet 1 | CONSULTATION Bejaia-Setif : 1 places libres
+[2026-11-28 17:56:20.243] Agence 3 | Guichet 2 | CONSULTATION Alger-Constantine : 1 places libres
+[2026-11-28 17:56:20.243] Agence 2 | Guichet 4 | CONSULTATION Alger-Constantine : 1 places libres
+[2026-11-28 17:56:20.243] Agence 1 | Guichet 4 | CONSULTATION Bejaia-Setif : 1 places libres
+[2026-11-28 17:56:20.243] Agence 3 | Guichet 4 | CONSULTATION Alger-Constantine : 1 places libres
+[2026-11-28 17:56:20.243] Agence 2 | Guichet 2 | CONSULTATION Alger-Constantine : 1 places libres
+[2026-11-28 17:56:20.243] Agence 2 | Guichet 1 | CONSULTATION Bejaia-Setif : 1 places libres
+[2026-11-28 17:56:20.243] Agence 1 | Guichet 2 | CONSULTATION Alger-Constantine : 1 places libres
+[2026-11-28 17:56:20.243] Agence 2 | Guichet 3 | ANNULATION client 2008, Setif-Alger : OK place 6 liberee
+[2026-11-28 17:56:20.243] Agence 1 | Guichet 2 | CONSULTATION Alger-Constantine : 1 places libres
+[2026-11-28 17:56:20.243] Agence 1 | Guichet 1 | ANNULATION client 1010, Alger-Bejaia : OK place 6 liberee
+[2026-11-28 17:56:20.243] Agence 2 | Guichet 1 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.243] Agence 2 | Guichet 2 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.244] Agence 3 | Guichet 4 | ANNULATION client 3006, Bejaia-Setif : OK place 2 liberee
+[2026-11-28 17:56:20.244] Agence 2 | Guichet 1 | CONSULTATION Alger-Constantine : 1 places libres
+[2026-11-28 17:56:20.244] Agence 1 | Guichet 1 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.244] Agence 2 | Guichet 2 | CONSULTATION Alger-Constantine : 1 places libres
+[2026-11-28 17:56:20.244] Agence 1 | Guichet 2 | CONSULTATION Alger-Constantine : 1 places libres
+[2026-11-28 17:56:20.244] Agence 2 | Guichet 3 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.244] Agence 1 | Guichet 4 | ANNULATION client 1017, Alger-Bejaia : OK place 11 liberee
+[2026-11-28 17:56:20.244] Agence 1 | Guichet 3 | ANNULATION client 1004, Setif-Alger : OK place 2 liberee
+[2026-11-28 17:56:20.244] Agence 2 | Guichet 3 | CONSULTATION Alger-Constantine : 1 places libres
+[2026-11-28 17:56:20.244] Agence 1 | Guichet 1 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.244] Agence 2 | Guichet 2 | CONSULTATION Alger-Constantine : 1 places libres
+[2026-11-28 17:56:20.244] Agence 2 | Guichet 4 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.244] Agence 3 | Guichet 4 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.244] Agence 1 | Guichet 2 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.244] Agence 2 | Guichet 2 | CONSULTATION Bejaia-Setif : 2 places libres
+[2026-11-28 17:56:20.244] Agence 1 | Guichet 1 | CONSULTATION Alger-Constantine : 1 places libres
+[2026-11-28 17:56:20.244] Agence 1 | Guichet 4 | CONSULTATION Alger-Constantine : 1 places libres
+[2026-11-28 17:56:20.244] Agence 3 | Guichet 1 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.244] Agence 1 | Guichet 3 | CONSULTATION Alger-Constantine : 1 places libres
+[2026-11-28 17:56:20.244] Agence 2 | Guichet 1 | ANNULATION client 2013, Alger-Bejaia : OK place 8 liberee
+[2026-11-28 17:56:20.244] Agence 1 | Guichet 3 | CONSULTATION Bejaia-Setif : 2 places libres
+[2026-11-28 17:56:20.244] Agence 2 | Guichet 2 | CONSULTATION Bejaia-Setif : 2 places libres
+[2026-11-28 17:56:20.244] Agence 1 | Guichet 2 | CONSULTATION Alger-Constantine : 1 places libres
+[2026-11-28 17:56:20.244] Agence 2 | Guichet 4 | CONSULTATION Alger-Constantine : 1 places libres
+[2026-11-28 17:56:20.244] Agence 3 | Guichet 4 | CONSULTATION Bejaia-Setif : 2 places libres
+[2026-11-28 17:56:20.244] Agence 2 | Guichet 3 | CONSULTATION Alger-Bejaia : 3 places libres
+[2026-11-28 17:56:20.244] Agence 3 | Guichet 3 | CONSULTATION Alger-Bejaia : 3 places libres
+[2026-11-28 17:56:20.244] Agence 1 | Guichet 1 | CONSULTATION Alger-Bejaia : 3 places libres
+[2026-11-28 17:56:20.244] Agence 3 | Guichet 2 | CONSULTATION Alger-Bejaia : 3 places libres
+[2026-11-28 17:56:20.244] Agence 1 | Guichet 4 | CONSULTATION Alger-Bejaia : 3 places libres
+[2026-11-28 17:56:20.244] Agence 3 | Guichet 4 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.244] Agence 2 | Guichet 1 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.244] Agence 1 | Guichet 2 | CONSULTATION Alger-Bejaia : 3 places libres
+[2026-11-28 17:56:20.244] Agence 3 | Guichet 1 | CONSULTATION Alger-Bejaia : 3 places libres
+[2026-11-28 17:56:20.244] Agence 1 | Guichet 3 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.244] Agence 3 | Guichet 1 | CONSULTATION Alger-Bejaia : 3 places libres
+[2026-11-28 17:56:20.244] Agence 1 | Guichet 2 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.244] Agence 1 | Guichet 3 | CONSULTATION Alger-Bejaia : 3 places libres
+[2026-11-28 17:56:20.244] Agence 2 | Guichet 1 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.244] Agence 1 | Guichet 4 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.244] Agence 3 | Guichet 2 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.244] Agence 1 | Guichet 1 | CONSULTATION Alger-Bejaia : 3 places libres
+[2026-11-28 17:56:20.244] Agence 2 | Guichet 3 | CONSULTATION Alger-Bejaia : 3 places libres
+[2026-11-28 17:56:20.244] Agence 3 | Guichet 3 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.245] Agence 2 | Guichet 2 | ALLER-RETOUR client 2503, Bejaia-Setif / Alger-Constantine : OK
+[2026-11-28 17:56:20.245] Agence 2 | Guichet 3 | CONSULTATION Bejaia-Setif : 1 places libres
+[2026-11-28 17:56:20.245] Agence 2 | Guichet 4 | CONSULTATION Bejaia-Setif : 1 places libres
+[2026-11-28 17:56:20.245] Agence 3 | Guichet 2 | CONSULTATION Bejaia-Setif : 1 places libres
+[2026-11-28 17:56:20.245] Agence 3 | Guichet 4 | CONSULTATION Bejaia-Setif : 1 places libres
+[2026-11-28 17:56:20.245] Agence 1 | Guichet 2 | CONSULTATION Bejaia-Setif : 1 places libres
+[2026-11-28 17:56:20.245] Agence 1 | Guichet 4 | CONSULTATION Bejaia-Setif : 1 places libres
+[2026-11-28 17:56:20.245] Agence 2 | Guichet 1 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.245] Agence 1 | Guichet 3 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.245] Agence 1 | Guichet 1 | CONSULTATION Alger-Bejaia : 3 places libres
+[2026-11-28 17:56:20.245] Agence 3 | Guichet 3 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.245] Agence 3 | Guichet 1 | CONSULTATION Alger-Bejaia : 3 places libres
+[2026-11-28 17:56:20.245] Agence 1 | Guichet 4 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.245] Agence 3 | Guichet 4 | CONSULTATION Alger-Bejaia : 3 places libres
+[2026-11-28 17:56:20.245] Agence 1 | Guichet 2 | CONSULTATION Alger-Bejaia : 3 places libres
+[2026-11-28 17:56:20.245] Agence 3 | Guichet 2 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.245] Agence 2 | Guichet 4 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.245] Agence 2 | Guichet 3 | CONSULTATION Alger-Constantine : 0 places libres
+[2026-11-28 17:56:20.245] Agence 3 | Guichet 1 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.245] Agence 3 | Guichet 3 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.245] Agence 1 | Guichet 3 | CONSULTATION Bejaia-Setif : 1 places libres
+[2026-11-28 17:56:20.245] Agence 2 | Guichet 3 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.245] Agence 1 | Guichet 4 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.245] Agence 3 | Guichet 1 | CONSULTATION Bejaia-Setif : 1 places libres
+[2026-11-28 17:56:20.245] Agence 2 | Guichet 2 | ANNULATION client 2017, Constantine-Bejaia : OK place 14 liberee
+[2026-11-28 17:56:20.245] Agence 2 | Guichet 1 | ANNULATION client 2001, Alger-Constantine : OK place 2 liberee
+[2026-11-28 17:56:20.245] Agence 1 | Guichet 4 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.245] Agence 3 | Guichet 3 | ALLER-RETOUR client 3502, Alger-Bejaia / Constantine-Bejaia : OK
+[2026-11-28 17:56:20.245] Agence 1 | Guichet 3 | ANNULATION client 1008, Bejaia-Setif : OK place 1 liberee
+[2026-11-28 17:56:20.245] Agence 3 | Guichet 2 | ALLER-RETOUR client 3504, Alger-Constantine / Constantine-Bejaia : ECHEC places insuffisantes
+[2026-11-28 17:56:20.246] Agence 2 | Guichet 1 | CONSULTATION Alger-Bejaia : 2 places libres
+[2026-11-28 17:56:20.246] Agence 1 | Guichet 1 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.246] Agence 2 | Guichet 3 | CONSULTATION Bejaia-Setif : 2 places libres
+[2026-11-28 17:56:20.246] Agence 1 | Guichet 4 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.246] Agence 2 | Guichet 2 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.246] Agence 2 | Guichet 4 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.246] Agence 3 | Guichet 3 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.246] Agence 1 | Guichet 2 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.246] Agence 3 | Guichet 1 | CONSULTATION Bejaia-Setif : 2 places libres
+[2026-11-28 17:56:20.246] Agence 3 | Guichet 4 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.246] Agence 3 | Guichet 2 | ALLER-RETOUR client 3503, Alger-Constantine / Constantine-Bejaia : ECHEC places insuffisantes
+[2026-11-28 17:56:20.246] Agence 1 | Guichet 3 | CONSULTATION Alger-Bejaia : 2 places libres
+[2026-11-28 17:56:20.246] Agence 2 | Guichet 4 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.246] Agence 2 | Guichet 2 | CONSULTATION Bejaia-Setif : 2 places libres
+[2026-11-28 17:56:20.246] Agence 1 | Guichet 4 | CONSULTATION Alger-Bejaia : 2 places libres
+[2026-11-28 17:56:20.246] Agence 3 | Guichet 4 | CONSULTATION Bejaia-Setif : 2 places libres
+[2026-11-28 17:56:20.246] Agence 3 | Guichet 2 | CONSULTATION Alger-Bejaia : 2 places libres
+[2026-11-28 17:56:20.246] Agence 1 | Guichet 3 | CONSULTATION Alger-Bejaia : 2 places libres
+[2026-11-28 17:56:20.246] Agence 2 | Guichet 1 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.246] Agence 3 | Guichet 2 | CONSULTATION Bejaia-Setif : 2 places libres
+[2026-11-28 17:56:20.246] Agence 2 | Guichet 2 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.246] Agence 2 | Guichet 4 | CONSULTATION Alger-Bejaia : 2 places libres
+[2026-11-28 17:56:20.246] Agence 2 | Guichet 1 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.246] Agence 3 | Guichet 4 | CONSULTATION Bejaia-Setif : 2 places libres
+[2026-11-28 17:56:20.246] Agence 1 | Guichet 4 | CONSULTATION Alger-Bejaia : 2 places libres
+[2026-11-28 17:56:20.246] Agence 1 | Guichet 1 | ANNULATION client 1005, Constantine-Bejaia : OK place 10 liberee
+[2026-11-28 17:56:20.246] Agence 2 | Guichet 4 | CONSULTATION Alger-Bejaia : 2 places libres
+[2026-11-28 17:56:20.246] Agence 1 | Guichet 1 | CONSULTATION Bejaia-Setif : 2 places libres
+[2026-11-28 17:56:20.246] Agence 3 | Guichet 2 | ANNULATION client 3003, Setif-Alger : OK place 3 liberee
+[2026-11-28 17:56:20.246] Agence 3 | Guichet 3 | ALLER-RETOUR client 3501, Alger-Constantine / Constantine-Bejaia : OK
+[2026-11-28 17:56:20.246] Agence 1 | Guichet 4 | CONSULTATION Alger-Constantine : 0 places libres
+[2026-11-28 17:56:20.246] Agence 1 | Guichet 1 | ANNULATION client 1015, Bejaia-Setif : OK place 7 liberee
+[2026-11-28 17:56:20.246] Agence 2 | Guichet 3 | CONSULTATION Alger-Constantine : 0 places libres
+[2026-11-28 17:56:20.247] Agence 3 | Guichet 3 | CONSULTATION Bejaia-Setif : 3 places libres
+[2026-11-28 17:56:20.247] Agence 2 | Guichet 3 | CONSULTATION Alger-Constantine : 0 places libres
+[2026-11-28 17:56:20.247] Agence 1 | Guichet 3 | ANNULATION client 1011, Constantine-Bejaia : OK place 6 liberee
+[2026-11-28 17:56:20.247] Agence 1 | Guichet 1 | CONSULTATION Setif-Alger : 3 places libres
+[2026-11-28 17:56:20.247] Agence 1 | Guichet 4 | CONSULTATION Setif-Alger : 3 places libres
+[2026-11-28 17:56:20.247] Agence 2 | Guichet 3 | CONSULTATION Alger-Bejaia : 2 places libres
+[2026-11-28 17:56:20.247] Agence 1 | Guichet 1 | CONSULTATION Setif-Alger : 3 places libres
+[2026-11-28 17:56:20.247] Agence 1 | Guichet 4 | CONSULTATION Bejaia-Setif : 3 places libres
+[2026-11-28 17:56:20.247] Agence 3 | Guichet 3 | CONSULTATION Alger-Bejaia : 2 places libres
+[2026-11-28 17:56:20.247] Agence 3 | Guichet 3 | CONSULTATION Setif-Alger : 3 places libres
+[2026-11-28 17:56:20.247] Agence 1 | Guichet 4 | CONSULTATION Setif-Alger : 3 places libres
+[2026-11-28 17:56:20.247] Agence 2 | Guichet 3 | CONSULTATION Setif-Alger : 3 places libres
+[2026-11-28 17:56:20.247] Agence 1 | Guichet 1 | CONSULTATION Setif-Alger : 3 places libres
+[2026-11-28 17:56:20.247] Agence 3 | Guichet 4 | ANNULATION client 3002, Constantine-Bejaia : OK place 4 liberee
+[2026-11-28 17:56:20.247] Agence 3 | Guichet 2 | CONSULTATION Constantine-Bejaia : 2 places libres
+[2026-11-28 17:56:20.247] Agence 1 | Guichet 3 | CONSULTATION Constantine-Bejaia : 2 places libres
+[2026-11-28 17:56:20.247] Agence 2 | Guichet 4 | CONSULTATION Constantine-Bejaia : 2 places libres
+[2026-11-28 17:56:20.247] Agence 2 | Guichet 1 | CONSULTATION Constantine-Bejaia : 2 places libres
+[2026-11-28 17:56:20.247] Agence 2 | Guichet 2 | CONSULTATION Constantine-Bejaia : 2 places libres
+[2026-11-28 17:56:20.247] Agence 2 | Guichet 3 | CONSULTATION Setif-Alger : 3 places libres
+[2026-11-28 17:56:20.247] Agence 3 | Guichet 1 | CONSULTATION Constantine-Bejaia : 2 places libres
+[2026-11-28 17:56:20.247] Agence 3 | Guichet 3 | CONSULTATION Alger-Bejaia : 2 places libres
+[2026-11-28 17:56:20.247] Agence 1 | Guichet 2 | CONSULTATION Constantine-Bejaia : 2 places libres
+[2026-11-28 17:56:20.247] Agence 2 | Guichet 2 | CONSULTATION Alger-Bejaia : 2 places libres
+[2026-11-28 17:56:20.247] Agence 2 | Guichet 1 | CONSULTATION Alger-Constantine : 0 places libres
+[2026-11-28 17:56:20.247] Agence 3 | Guichet 1 | CONSULTATION Setif-Alger : 3 places libres
+[2026-11-28 17:56:20.247] Agence 1 | Guichet 3 | CONSULTATION Alger-Bejaia : 2 places libres
+[2026-11-28 17:56:20.247] Agence 2 | Guichet 4 | CONSULTATION Alger-Constantine : 0 places libres
+[2026-11-28 17:56:20.247] Agence 1 | Guichet 4 | ALLER-RETOUR client 1502, Constantine-Bejaia / Bejaia-Setif : OK
+[2026-11-28 17:56:20.247] Agence 1 | Guichet 3 | CONSULTATION Alger-Constantine : 0 places libres
+[2026-11-28 17:56:20.248] Agence 2 | Guichet 3 | ANNULATION client 2003, Constantine-Bejaia : OK place 2 liberee
+[2026-11-28 17:56:20.248] Agence 3 | Guichet 2 | ANNULATION client 3012, Bejaia-Setif : OK place 6 liberee
+[2026-11-28 17:56:20.248] Agence 1 | Guichet 2 | CONSULTATION Bejaia-Setif : 3 places libres
+[2026-11-28 17:56:20.248] Agence 3 | Guichet 4 | CONSULTATION Bejaia-Setif : 3 places libres
+[2026-11-28 17:56:20.248] Agence 2 | Guichet 3 | CONSULTATION Setif-Alger : 3 places libres
+[2026-11-28 17:56:20.248] Agence 1 | Guichet 1 | CONSULTATION Bejaia-Setif : 3 places libres
+[2026-11-28 17:56:20.248] Agence 3 | Guichet 3 | CONSULTATION Bejaia-Setif : 3 places libres
+[2026-11-28 17:56:20.248] Agence 1 | Guichet 1 | CONSULTATION Setif-Alger : 3 places libres
+[2026-11-28 17:56:20.248] Agence 3 | Guichet 3 | CONSULTATION Bejaia-Setif : 3 places libres
+[2026-11-28 17:56:20.248] Agence 3 | Guichet 4 | CONSULTATION Alger-Constantine : 0 places libres
+[2026-11-28 17:56:20.248] Agence 2 | Guichet 1 | ANNULATION client 2005, Constantine-Bejaia : OK place 7 liberee
+[2026-11-28 17:56:20.248] Agence 3 | Guichet 4 | CONSULTATION Alger-Constantine : 0 places libres
+[2026-11-28 17:56:20.248] Agence 3 | Guichet 3 | CONSULTATION Setif-Alger : 3 places libres
+[2026-11-28 17:56:20.249] Agence 3 | Guichet 3 | CONSULTATION Setif-Alger : 3 places libres
+[2026-11-28 17:56:20.249] Agence 3 | Guichet 1 | ALLER-RETOUR client 3506, Constantine-Bejaia / Alger-Bejaia : OK
+[2026-11-28 17:56:20.249] Agence 3 | Guichet 4 | CONSULTATION Alger-Bejaia : 1 places libres
+[2026-11-28 17:56:20.249] Agence 3 | Guichet 3 | CONSULTATION Alger-Constantine : 0 places libres
+[2026-11-28 17:56:20.249] Agence 1 | Guichet 2 | CONSULTATION Alger-Bejaia : 1 places libres
+[2026-11-28 17:56:20.249] Agence 3 | Guichet 2 | CONSULTATION Alger-Bejaia : 1 places libres
+[2026-11-28 17:56:20.249] Agence 1 | Guichet 1 | CONSULTATION Alger-Bejaia : 1 places libres
+[2026-11-28 17:56:20.249] Agence 2 | Guichet 2 | ANNULATION client 2004, Constantine-Bejaia : OK place 3 liberee
+[2026-11-28 17:56:20.249] Agence 3 | Guichet 3 | CONSULTATION Alger-Bejaia : 1 places libres
+[2026-11-28 17:56:20.249] Agence 1 | Guichet 4 | CONSULTATION Constantine-Bejaia : 3 places libres
+[2026-11-28 17:56:20.249] Agence 3 | Guichet 1 | CONSULTATION Constantine-Bejaia : 3 places libres
+[2026-11-28 17:56:20.249] Agence 2 | Guichet 1 | CONSULTATION Constantine-Bejaia : 3 places libres
+[2026-11-28 17:56:20.249] Agence 2 | Guichet 2 | CONSULTATION Constantine-Bejaia : 3 places libres
+[2026-11-28 17:56:20.249] Agence 1 | Guichet 2 | ALLER-RETOUR client 1503, Setif-Alger / Bejaia-Setif : OK
+[2026-11-28 17:56:20.249] Agence 2 | Guichet 3 | CONSULTATION Constantine-Bejaia : 3 places libres
+[2026-11-28 17:56:20.249] Agence 2 | Guichet 4 | CONSULTATION Constantine-Bejaia : 3 places libres
+[2026-11-28 17:56:20.249] Agence 3 | Guichet 2 | CONSULTATION Constantine-Bejaia : 3 places libres
+[2026-11-28 17:56:20.249] Agence 1 | Guichet 3 | CONSULTATION Constantine-Bejaia : 3 places libres
+[2026-11-28 17:56:20.249] Agence 1 | Guichet 3 | CONSULTATION Alger-Constantine : 0 places libres
+[2026-11-28 17:56:20.249] Agence 3 | Guichet 3 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.249] Agence 2 | Guichet 3 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.249] Agence 3 | Guichet 2 | CONSULTATION Alger-Bejaia : 1 places libres
+[2026-11-28 17:56:20.249] Agence 2 | Guichet 1 | CONSULTATION Alger-Constantine : 0 places libres
+[2026-11-28 17:56:20.249] Agence 1 | Guichet 4 | CONSULTATION Constantine-Bejaia : 3 places libres
+[2026-11-28 17:56:20.249] Agence 1 | Guichet 3 | CONSULTATION Alger-Constantine : 0 places libres
+[2026-11-28 17:56:20.249] Agence 2 | Guichet 1 | CONSULTATION Alger-Bejaia : 1 places libres
+[2026-11-28 17:56:20.249] Agence 1 | Guichet 4 | CONSULTATION Alger-Constantine : 0 places libres
+[2026-11-28 17:56:20.250] Agence 1 | Guichet 4 | CONSULTATION Alger-Bejaia : 1 places libres
+[2026-11-28 17:56:20.250] Agence 3 | Guichet 1 | ANNULATION client 3014, Constantine-Bejaia : OK place 13 liberee
+[2026-11-28 17:56:20.250] Agence 2 | Guichet 1 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.250] Agence 1 | Guichet 3 | CONSULTATION Alger-Bejaia : 1 places libres
+[2026-11-28 17:56:20.250] Agence 1 | Guichet 3 | CONSULTATION Alger-Bejaia : 1 places libres
+[2026-11-28 17:56:20.250] Agence 1 | Guichet 4 | CONSULTATION Alger-Constantine : 0 places libres
+[2026-11-28 17:56:20.250] Agence 1 | Guichet 4 | CONSULTATION Alger-Constantine : 0 places libres
+[2026-11-28 17:56:20.250] Agence 1 | Guichet 1 | ALLER-RETOUR client 1501, Constantine-Bejaia / Bejaia-Setif : OK
+[2026-11-28 17:56:20.250] Agence 1 | Guichet 3 | CONSULTATION Alger-Constantine : 0 places libres
+[2026-11-28 17:56:20.250] Agence 2 | Guichet 1 | CONSULTATION Constantine-Bejaia : 3 places libres
+[2026-11-28 17:56:20.250] Agence 3 | Guichet 1 | CONSULTATION Bejaia-Setif : 1 places libres
+[2026-11-28 17:56:20.250] Agence 2 | Guichet 4 | CONSULTATION Constantine-Bejaia : 3 places libres
+[2026-11-28 17:56:20.250] Agence 2 | Guichet 3 | CONSULTATION Constantine-Bejaia : 3 places libres
+[2026-11-28 17:56:20.250] Agence 3 | Guichet 2 | CONSULTATION Constantine-Bejaia : 3 places libres
+[2026-11-28 17:56:20.250] Agence 3 | Guichet 3 | CONSULTATION Constantine-Bejaia : 3 places libres
+[2026-11-28 17:56:20.250] Agence 1 | Guichet 2 | CONSULTATION Constantine-Bejaia : 3 places libres
+[2026-11-28 17:56:20.250] Agence 2 | Guichet 2 | CONSULTATION Bejaia-Setif : 1 places libres
+[2026-11-28 17:56:20.250] Agence 1 | Guichet 3 | CONSULTATION Bejaia-Setif : 1 places libres
+[2026-11-28 17:56:20.250] Agence 1 | Guichet 1 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.250] Agence 3 | Guichet 4 | CONSULTATION Bejaia-Setif : 1 places libres
+[2026-11-28 17:56:20.250] Agence 3 | Guichet 4 | CONSULTATION Constantine-Bejaia : 3 places libres
+[2026-11-28 17:56:20.250] Agence 2 | Guichet 2 | CONSULTATION Bejaia-Setif : 1 places libres
+[2026-11-28 17:56:20.250] Agence 1 | Guichet 2 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.250] Agence 2 | Guichet 1 | CONSULTATION Alger-Bejaia : 1 places libres
+[2026-11-28 17:56:20.250] Agence 1 | Guichet 1 | CONSULTATION Bejaia-Setif : 1 places libres
+[2026-11-28 17:56:20.250] Agence 3 | Guichet 1 | CONSULTATION Bejaia-Setif : 1 places libres
+[2026-11-28 17:56:20.250] Agence 2 | Guichet 4 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.250] Agence 2 | Guichet 3 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.250] Agence 1 | Guichet 4 | ANNULATION client 1013, Alger-Constantine : OK place 7 liberee
+[2026-11-28 17:56:20.250] Agence 2 | Guichet 3 | CONSULTATION Constantine-Bejaia : 3 places libres
+[2026-11-28 17:56:20.250] Agence 2 | Guichet 2 | CONSULTATION Bejaia-Setif : 1 places libres
+[2026-11-28 17:56:20.250] Agence 1 | Guichet 1 | CONSULTATION Alger-Bejaia : 1 places libres
+[2026-11-28 17:56:20.251] Agence 1 | Guichet 4 | CONSULTATION Alger-Bejaia : 1 places libres
+[2026-11-28 17:56:20.251] Agence 2 | Guichet 3 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.251] Agence 1 | Guichet 3 | ANNULATION client 1014, Alger-Constantine : OK place 8 liberee
+[2026-11-28 17:56:20.251] Agence 1 | Guichet 4 | CONSULTATION Alger-Bejaia : 1 places libres
+[2026-11-28 17:56:20.251] Agence 2 | Guichet 3 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.251] Agence 2 | Guichet 3 | CONSULTATION Constantine-Bejaia : 3 places libres
+[2026-11-28 17:56:20.251] Agence 1 | Guichet 2 | ALLER-RETOUR client 1507, Alger-Constantine / Bejaia-Setif : OK
+[2026-11-28 17:56:20.251] Agence 2 | Guichet 3 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.251] Agence 3 | Guichet 4 | CONSULTATION Alger-Constantine : 1 places libres
+[2026-11-28 17:56:20.251] Agence 3 | Guichet 2 | CONSULTATION Alger-Constantine : 1 places libres
+[2026-11-28 17:56:20.251] Agence 1 | Guichet 3 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.251] Agence 2 | Guichet 2 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.251] Agence 3 | Guichet 3 | CONSULTATION Alger-Constantine : 1 places libres
+[2026-11-28 17:56:20.251] Agence 2 | Guichet 4 | CONSULTATION Alger-Constantine : 1 places libres
+[2026-11-28 17:56:20.251] Agence 3 | Guichet 1 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.251] Agence 1 | Guichet 1 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.251] Agence 2 | Guichet 1 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.251] Agence 1 | Guichet 4 | CONSULTATION Alger-Constantine : 1 places libres
+[2026-11-28 17:56:20.251] Agence 2 | Guichet 3 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.251] Agence 1 | Guichet 2 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.251] Agence 3 | Guichet 2 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.251] Agence 1 | Guichet 3 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.251] Agence 2 | Guichet 1 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.251] Agence 2 | Guichet 2 | CONSULTATION Alger-Constantine : 1 places libres
+[2026-11-28 17:56:20.251] Agence 1 | Guichet 4 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.251] Agence 2 | Guichet 4 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.251] Agence 3 | Guichet 1 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.251] Agence 1 | Guichet 1 | CONSULTATION Alger-Constantine : 1 places libres
+[2026-11-28 17:56:20.251] Agence 2 | Guichet 3 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.251] Agence 1 | Guichet 2 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.251] Agence 3 | Guichet 3 | CONSULTATION Alger-Bejaia : 1 places libres
+[2026-11-28 17:56:20.251] Agence 3 | Guichet 4 | CONSULTATION Constantine-Bejaia : 3 places libres
+[2026-11-28 17:56:20.252] Agence 3 | Guichet 3 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.252] Agence 1 | Guichet 1 | CONSULTATION Constantine-Bejaia : 3 places libres
+[2026-11-28 17:56:20.252] Agence 2 | Guichet 4 | CONSULTATION Alger-Bejaia : 1 places libres
+[2026-11-28 17:56:20.252] Agence 3 | Guichet 4 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.252] Agence 3 | Guichet 1 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.252] Agence 1 | Guichet 4 | CONSULTATION Alger-Bejaia : 1 places libres
+[2026-11-28 17:56:20.252] Agence 2 | Guichet 2 | CONSULTATION Alger-Bejaia : 1 places libres
+[2026-11-28 17:56:20.252] Agence 2 | Guichet 1 | CONSULTATION Alger-Constantine : 1 places libres
+[2026-11-28 17:56:20.252] Agence 3 | Guichet 2 | CONSULTATION Alger-Constantine : 1 places libres
+[2026-11-28 17:56:20.252] Agence 1 | Guichet 3 | CONSULTATION Alger-Constantine : 1 places libres
+[2026-11-28 17:56:20.252] Agence 3 | Guichet 3 | CONSULTATION Constantine-Bejaia : 3 places libres
+[2026-11-28 17:56:20.252] Agence 2 | Guichet 2 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.252] Agence 3 | Guichet 2 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.252] Agence 1 | Guichet 3 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.252] Agence 2 | Guichet 1 | CONSULTATION Setif-Alger : 2 places libres
+[2026-11-28 17:56:20.252] Agence 3 | Guichet 1 | CONSULTATION Constantine-Bejaia : 3 places libres
+[2026-11-28 17:56:20.252] Agence 1 | Guichet 1 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.252] Agence 2 | Guichet 4 | CONSULTATION Alger-Bejaia : 1 places libres
+[2026-11-28 17:56:20.252] Agence 2 | Guichet 1 | CONSULTATION Alger-Bejaia : 1 places libres
+[2026-11-28 17:56:20.252] Agence 2 | Guichet 2 | CONSULTATION Alger-Bejaia : 1 places libres
+[2026-11-28 17:56:20.252] Agence 1 | Guichet 3 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.252] Agence 2 | Guichet 3 | ANNULATION client 2002, Alger-Constantine : OK place 3 liberee
+[2026-11-28 17:56:20.252] Agence 2 | Guichet 4 | ALLER-RETOUR client 2502, Constantine-Bejaia / Setif-Alger : OK
+[2026-11-28 17:56:20.252] Agence 3 | Guichet 4 | ANNULATION client 3001, Alger-Constantine : OK place 4 liberee
+[2026-11-28 17:56:20.252] Agence 2 | Guichet 4 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.253] Agence 2 | Guichet 1 | ALLER-RETOUR client 2506, Constantine-Bejaia / Alger-Bejaia : OK
+[2026-11-28 17:56:20.253] Agence 2 | Guichet 4 | CONSULTATION Setif-Alger : 1 places libres
+[2026-11-28 17:56:20.253] Agence 2 | Guichet 3 | ANNULATION client 2006, Alger-Bejaia : OK place 1 liberee
+[2026-11-28 17:56:20.253] Agence 1 | Guichet 3 | ALLER-RETOUR client 1504, Alger-Constantine / Constantine-Bejaia : OK
+[2026-11-28 17:56:20.253] Agence 2 | Guichet 1 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.253] Agence 1 | Guichet 2 | CONSULTATION Alger-Constantine : 2 places libres
+[2026-11-28 17:56:20.253] Agence 2 | Guichet 2 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.253] Agence 3 | Guichet 4 | CONSULTATION Alger-Constantine : 2 places libres
+[2026-11-28 17:56:20.253] Agence 3 | Guichet 1 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.253] Agence 3 | Guichet 2 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.253] Agence 1 | Guichet 1 | CONSULTATION Alger-Constantine : 2 places libres
+[2026-11-28 17:56:20.253] Agence 3 | Guichet 3 | CONSULTATION Alger-Constantine : 2 places libres
+[2026-11-28 17:56:20.253] Agence 1 | Guichet 3 | CONSULTATION Alger-Bejaia : 1 places libres
+[2026-11-28 17:56:20.253] Agence 2 | Guichet 3 | CONSULTATION Alger-Constantine : 2 places libres
+[2026-11-28 17:56:20.253] Agence 1 | Guichet 4 | CONSULTATION Alger-Constantine : 2 places libres
+[2026-11-28 17:56:20.253] Agence 2 | Guichet 4 | CONSULTATION Alger-Bejaia : 1 places libres
+[2026-11-28 17:56:20.253] Agence 1 | Guichet 4 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.253] Agence 2 | Guichet 3 | CONSULTATION Alger-Bejaia : 1 places libres
+[2026-11-28 17:56:20.253] Agence 1 | Guichet 3 | CONSULTATION Alger-Bejaia : 1 places libres
+[2026-11-28 17:56:20.253] Agence 3 | Guichet 3 | CONSULTATION Alger-Bejaia : 1 places libres
+[2026-11-28 17:56:20.253] Agence 1 | Guichet 1 | CONSULTATION Alger-Constantine : 2 places libres
+[2026-11-28 17:56:20.253] Agence 3 | Guichet 2 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.253] Agence 2 | Guichet 2 | CONSULTATION Alger-Constantine : 2 places libres
+[2026-11-28 17:56:20.253] Agence 3 | Guichet 1 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.253] Agence 3 | Guichet 4 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.253] Agence 2 | Guichet 1 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.253] Agence 1 | Guichet 2 | CONSULTATION Alger-Constantine : 2 places libres
+[2026-11-28 17:56:20.253] Agence 3 | Guichet 4 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.253] Agence 3 | Guichet 1 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.253] Agence 1 | Guichet 4 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.253] Agence 1 | Guichet 3 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.253] Agence 3 | Guichet 3 | CONSULTATION Setif-Alger : 1 places libres
+[2026-11-28 17:56:20.253] Agence 1 | Guichet 1 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.254] Agence 1 | Guichet 1 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.254] Agence 3 | Guichet 2 | ANNULATION client 3008, Alger-Bejaia : OK place 7 liberee
+[2026-11-28 17:56:20.254] Agence 3 | Guichet 3 | CONSULTATION Setif-Alger : 1 places libres
+[2026-11-28 17:56:20.254] Agence 2 | Guichet 4 | ANNULATION client 2009, Alger-Constantine : OK place 5 liberee
+[2026-11-28 17:56:20.254] Agence 1 | Guichet 4 | CONSULTATION Alger-Bejaia : 2 places libres
+[2026-11-28 17:56:20.254] Agence 3 | Guichet 1 | CONSULTATION Alger-Constantine : 3 places libres
+[2026-11-28 17:56:20.254] Agence 1 | Guichet 2 | CONSULTATION Alger-Bejaia : 2 places libres
+[2026-11-28 17:56:20.254] Agence 3 | Guichet 4 | CONSULTATION Alger-Constantine : 3 places libres
+[2026-11-28 17:56:20.254] Agence 1 | Guichet 3 | CONSULTATION Alger-Constantine : 3 places libres
+[2026-11-28 17:56:20.254] Agence 2 | Guichet 1 | CONSULTATION Alger-Constantine : 3 places libres
+[2026-11-28 17:56:20.254] Agence 2 | Guichet 3 | CONSULTATION Alger-Constantine : 3 places libres
+[2026-11-28 17:56:20.254] Agence 3 | Guichet 2 | CONSULTATION Alger-Bejaia : 2 places libres
+[2026-11-28 17:56:20.254] Agence 2 | Guichet 2 | CONSULTATION Alger-Constantine : 3 places libres
+[2026-11-28 17:56:20.254] Agence 2 | Guichet 2 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.254] Agence 2 | Guichet 1 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.254] Agence 2 | Guichet 3 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.254] Agence 3 | Guichet 4 | CONSULTATION Alger-Bejaia : 2 places libres
+[2026-11-28 17:56:20.254] Agence 1 | Guichet 3 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.254] Agence 1 | Guichet 2 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.254] Agence 1 | Guichet 4 | CONSULTATION Alger-Bejaia : 2 places libres
+[2026-11-28 17:56:20.254] Agence 3 | Guichet 1 | CONSULTATION Alger-Bejaia : 2 places libres
+[2026-11-28 17:56:20.254] Agence 3 | Guichet 4 | CONSULTATION Constantine-Bejaia : 0 places libres
+[2026-11-28 17:56:20.254] Agence 2 | Guichet 3 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.254] Agence 2 | Guichet 1 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.254] Agence 1 | Guichet 1 | ANNULATION client 1002, Alger-Constantine : OK place 1 liberee
+[2026-11-28 17:56:20.254] Agence 2 | Guichet 2 | CONSULTATION Alger-Constantine : 4 places libres
+[2026-11-28 17:56:20.254] Agence 3 | Guichet 3 | CONSULTATION Alger-Constantine : 4 places libres
+[2026-11-28 17:56:20.254] Agence 1 | Guichet 3 | CONSULTATION Alger-Constantine : 4 places libres
+[2026-11-28 17:56:20.254] Agence 1 | Guichet 2 | CONSULTATION Alger-Constantine : 4 places libres
+[2026-11-28 17:56:20.254] Agence 2 | Guichet 1 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.254] Agence 2 | Guichet 3 | CONSULTATION Alger-Bejaia : 2 places libres
+[2026-11-28 17:56:20.254] Agence 3 | Guichet 4 | CONSULTATION Setif-Alger : 1 places libres
+[2026-11-28 17:56:20.254] Agence 3 | Guichet 2 | CONSULTATION Alger-Constantine : 4 places libres
+[2026-11-28 17:56:20.254] Agence 2 | Guichet 4 | CONSULTATION Alger-Constantine : 4 places libres
+[2026-11-28 17:56:20.254] Agence 3 | Guichet 4 | CONSULTATION Alger-Bejaia : 2 places libres
+[2026-11-28 17:56:20.254] Agence 2 | Guichet 3 | CONSULTATION Setif-Alger : 1 places libres
+[2026-11-28 17:56:20.254] Agence 2 | Guichet 2 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.254] Agence 1 | Guichet 3 | CONSULTATION Alger-Constantine : 4 places libres
+[2026-11-28 17:56:20.254] Agence 1 | Guichet 2 | CONSULTATION Alger-Bejaia : 2 places libres
+[2026-11-28 17:56:20.255] Agence 1 | Guichet 4 | ANNULATION client 1006, Constantine-Bejaia : OK place 5 liberee
+[2026-11-28 17:56:20.255] Agence 3 | Guichet 3 | CONSULTATION Constantine-Bejaia : 1 places libres
+[2026-11-28 17:56:20.255] Agence 1 | Guichet 1 | CONSULTATION Constantine-Bejaia : 1 places libres
+[2026-11-28 17:56:20.255] Agence 3 | Guichet 2 | CONSULTATION Constantine-Bejaia : 1 places libres
+[2026-11-28 17:56:20.255] Agence 2 | Guichet 1 | CONSULTATION Constantine-Bejaia : 1 places libres
+[2026-11-28 17:56:20.255] Agence 1 | Guichet 2 | CONSULTATION Constantine-Bejaia : 1 places libres
+[2026-11-28 17:56:20.255] Agence 2 | Guichet 4 | CONSULTATION Constantine-Bejaia : 1 places libres
+[2026-11-28 17:56:20.255] Agence 3 | Guichet 4 | CONSULTATION Alger-Constantine : 4 places libres
+[2026-11-28 17:56:20.255] Agence 2 | Guichet 2 | CONSULTATION Alger-Bejaia : 2 places libres
+[2026-11-28 17:56:20.255] Agence 2 | Guichet 3 | CONSULTATION Alger-Constantine : 4 places libres
+[2026-11-28 17:56:20.255] Agence 3 | Guichet 1 | CONSULTATION Constantine-Bejaia : 1 places libres
+[2026-11-28 17:56:20.255] Agence 2 | Guichet 3 | CONSULTATION Constantine-Bejaia : 1 places libres
+[2026-11-28 17:56:20.255] Agence 3 | Guichet 1 | CONSULTATION Constantine-Bejaia : 1 places libres
+[2026-11-28 17:56:20.255] Agence 3 | Guichet 4 | CONSULTATION Constantine-Bejaia : 1 places libres
+[2026-11-28 17:56:20.255] Agence 2 | Guichet 1 | CONSULTATION Setif-Alger : 1 places libres
+[2026-11-28 17:56:20.255] Agence 2 | Guichet 4 | CONSULTATION Alger-Constantine : 4 places libres
+[2026-11-28 17:56:20.255] Agence 3 | Guichet 2 | CONSULTATION Setif-Alger : 1 places libres
+[2026-11-28 17:56:20.255] Agence 2 | Guichet 2 | CONSULTATION Alger-Constantine : 4 places libres
+[2026-11-28 17:56:20.255] Agence 3 | Guichet 3 | CONSULTATION Alger-Constantine : 4 places libres
+[2026-11-28 17:56:20.255] Agence 1 | Guichet 3 | ANNULATION client 1009, Alger-Bejaia : OK place 3 liberee
+[2026-11-28 17:56:20.255] Agence 3 | Guichet 3 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.255] Agence 2 | Guichet 2 | CONSULTATION Constantine-Bejaia : 1 places libres
+[2026-11-28 17:56:20.255] Agence 3 | Guichet 2 | CONSULTATION Alger-Constantine : 4 places libres
+[2026-11-28 17:56:20.255] Agence 2 | Guichet 3 | CONSULTATION Constantine-Bejaia : 1 places libres
+[2026-11-28 17:56:20.255] Agence 3 | Guichet 4 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.255] Agence 2 | Guichet 4 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.255] Agence 2 | Guichet 1 | CONSULTATION Alger-Constantine : 4 places libres
+[2026-11-28 17:56:20.255] Agence 2 | Guichet 4 | CONSULTATION Constantine-Bejaia : 1 places libres
+[2026-11-28 17:56:20.255] Agence 1 | Guichet 3 | CONSULTATION Alger-Constantine : 4 places libres
+[2026-11-28 17:56:20.255] Agence 3 | Guichet 4 | CONSULTATION Alger-Constantine : 4 places libres
+[2026-11-28 17:56:20.255] Agence 3 | Guichet 2 | CONSULTATION Constantine-Bejaia : 1 places libres
+[2026-11-28 17:56:20.255] Agence 3 | Guichet 3 | ANNULATION client 3016, Bejaia-Setif : OK place 8 liberee
+[2026-11-28 17:56:20.255] Agence 3 | Guichet 1 | ANNULATION client 3010, Alger-Bejaia : OK place 5 liberee
+[2026-11-28 17:56:20.255] Agence 2 | Guichet 4 | CONSULTATION Alger-Constantine : 4 places libres
+[2026-11-28 17:56:20.256] Agence 3 | Guichet 1 | CONSULTATION Alger-Constantine : 4 places libres
+[2026-11-28 17:56:20.256] Agence 1 | Guichet 3 | ANNULATION client 1016, Alger-Bejaia : OK place 10 liberee
+[2026-11-28 17:56:20.256] Agence 3 | Guichet 3 | CONSULTATION Alger-Bejaia : 5 places libres
+[2026-11-28 17:56:20.256] Agence 1 | Guichet 2 | CONSULTATION Alger-Bejaia : 5 places libres
+[2026-11-28 17:56:20.256] Agence 3 | Guichet 4 | CONSULTATION Alger-Bejaia : 5 places libres
+[2026-11-28 17:56:20.256] Agence 1 | Guichet 4 | CONSULTATION Alger-Bejaia : 5 places libres
+[2026-11-28 17:56:20.256] Agence 3 | Guichet 2 | CONSULTATION Alger-Bejaia : 5 places libres
+[2026-11-28 17:56:20.256] Agence 2 | Guichet 1 | CONSULTATION Alger-Bejaia : 5 places libres
+[2026-11-28 17:56:20.256] Agence 1 | Guichet 1 | CONSULTATION Alger-Bejaia : 5 places libres
+[2026-11-28 17:56:20.256] Agence 2 | Guichet 3 | ALLER-RETOUR client 2501, Alger-Constantine / Bejaia-Setif : OK
+[2026-11-28 17:56:20.256] Agence 2 | Guichet 2 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.256] Agence 2 | Guichet 1 | CONSULTATION Alger-Constantine : 3 places libres
+[2026-11-28 17:56:20.256] Agence 2 | Guichet 4 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.256] Agence 1 | Guichet 1 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.256] Agence 3 | Guichet 1 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.256] Agence 3 | Guichet 4 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.256] Agence 1 | Guichet 3 | CONSULTATION Alger-Constantine : 3 places libres
+[2026-11-28 17:56:20.256] Agence 3 | Guichet 3 | CONSULTATION Alger-Constantine : 3 places libres
+[2026-11-28 17:56:20.256] Agence 2 | Guichet 3 | CONSULTATION Constantine-Bejaia : 1 places libres
+[2026-11-28 17:56:20.256] Agence 3 | Guichet 2 | CONSULTATION Constantine-Bejaia : 1 places libres
+[2026-11-28 17:56:20.256] Agence 1 | Guichet 4 | CONSULTATION Alger-Bejaia : 5 places libres
+[2026-11-28 17:56:20.256] Agence 1 | Guichet 2 | CONSULTATION Constantine-Bejaia : 1 places libres
+[2026-11-28 17:56:20.256] Agence 1 | Guichet 2 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.256] Agence 3 | Guichet 2 | CONSULTATION Alger-Bejaia : 5 places libres
+[2026-11-28 17:56:20.256] Agence 1 | Guichet 4 | CONSULTATION Alger-Bejaia : 5 places libres
+[2026-11-28 17:56:20.256] Agence 2 | Guichet 3 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.256] Agence 3 | Guichet 3 | CONSULTATION Alger-Constantine : 3 places libres
+[2026-11-28 17:56:20.256] Agence 1 | Guichet 3 | CONSULTATION Constantine-Bejaia : 1 places libres
+[2026-11-28 17:56:20.256] Agence 3 | Guichet 4 | CONSULTATION Setif-Alger : 1 places libres
+[2026-11-28 17:56:20.256] Agence 3 | Guichet 1 | CONSULTATION Alger-Bejaia : 5 places libres
+[2026-11-28 17:56:20.256] Agence 2 | Guichet 4 | CONSULTATION Alger-Constantine : 3 places libres
+[2026-11-28 17:56:20.256] Agence 1 | Guichet 1 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.256] Agence 2 | Guichet 2 | CONSULTATION Setif-Alger : 1 places libres
+[2026-11-28 17:56:20.256] Agence 2 | Guichet 1 | CONSULTATION Alger-Constantine : 3 places libres
+[2026-11-28 17:56:20.256] Agence 3 | Guichet 1 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.256] Agence 2 | Guichet 4 | CONSULTATION Constantine-Bejaia : 1 places libres
+[2026-11-28 17:56:20.256] Agence 2 | Guichet 2 | CONSULTATION Alger-Constantine : 3 places libres
+[2026-11-28 17:56:20.256] Agence 1 | Guichet 2 | CONSULTATION Alger-Constantine : 3 places libres
+[2026-11-28 17:56:20.256] Agence 3 | Guichet 2 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.256] Agence 3 | Guichet 4 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.257] Agence 3 | Guichet 2 | CONSULTATION Alger-Constantine : 3 places libres
+[2026-11-28 17:56:20.257] Agence 3 | Guichet 4 | CONSULTATION Alger-Constantine : 3 places libres
+[2026-11-28 17:56:20.257] Agence 3 | Guichet 1 | CONSULTATION Alger-Bejaia : 5 places libres
+[2026-11-28 17:56:20.257] Agence 2 | Guichet 4 | CONSULTATION Constantine-Bejaia : 1 places libres
+[2026-11-28 17:56:20.257] Agence 1 | Guichet 2 | CONSULTATION Alger-Bejaia : 5 places libres
+[2026-11-28 17:56:20.257] Agence 1 | Guichet 4 | ANNULATION client 1001, Setif-Alger : OK place 1 liberee
+[2026-11-28 17:56:20.257] Agence 2 | Guichet 4 | CONSULTATION Alger-Bejaia : 5 places libres
+[2026-11-28 17:56:20.257] Agence 1 | Guichet 4 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.257] Agence 3 | Guichet 1 | ANNULATION client 3009, Constantine-Bejaia : OK place 11 liberee
+[2026-11-28 17:56:20.257] Agence 1 | Guichet 4 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.257] Agence 2 | Guichet 3 | ANNULATION client 2015, Setif-Alger : OK place 8 liberee
+[2026-11-28 17:56:20.257] Agence 2 | Guichet 4 | CONSULTATION Constantine-Bejaia : 2 places libres
+[2026-11-28 17:56:20.257] Agence 1 | Guichet 2 | CONSULTATION Constantine-Bejaia : 2 places libres
+[2026-11-28 17:56:20.257] Agence 1 | Guichet 4 | ALLER-RETOUR client 1505, Bejaia-Setif / Constantine-Bejaia : ECHEC places insuffisantes
+[2026-11-28 17:56:20.257] Agence 1 | Guichet 4 | CONSULTATION Alger-Bejaia : 5 places libres
+[2026-11-28 17:56:20.257] Agence 1 | Guichet 2 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.257] Agence 2 | Guichet 1 | ANNULATION client 2011, Setif-Alger : OK place 7 liberee
+[2026-11-28 17:56:20.257] Agence 2 | Guichet 3 | CONSULTATION Constantine-Bejaia : 2 places libres
+[2026-11-28 17:56:20.257] Agence 3 | Guichet 1 | CONSULTATION Setif-Alger : 4 places libres
+[2026-11-28 17:56:20.257] Agence 3 | Guichet 2 | CONSULTATION Setif-Alger : 4 places libres
+[2026-11-28 17:56:20.257] Agence 3 | Guichet 4 | CONSULTATION Setif-Alger : 4 places libres
+[2026-11-28 17:56:20.257] Agence 2 | Guichet 4 | CONSULTATION Setif-Alger : 4 places libres
+[2026-11-28 17:56:20.257] Agence 3 | Guichet 3 | CONSULTATION Setif-Alger : 4 places libres
+[2026-11-28 17:56:20.257] Agence 1 | Guichet 4 | CONSULTATION Setif-Alger : 4 places libres
+[2026-11-28 17:56:20.257] Agence 1 | Guichet 3 | CONSULTATION Setif-Alger : 4 places libres
+[2026-11-28 17:56:20.257] Agence 1 | Guichet 1 | CONSULTATION Setif-Alger : 4 places libres
+[2026-11-28 17:56:20.257] Agence 2 | Guichet 3 | CONSULTATION Alger-Constantine : 3 places libres
+[2026-11-28 17:56:20.258] Agence 1 | Guichet 2 | CONSULTATION Constantine-Bejaia : 2 places libres
+[2026-11-28 17:56:20.258] Agence 2 | Guichet 1 | CONSULTATION Alger-Constantine : 3 places libres
+[2026-11-28 17:56:20.258] Agence 2 | Guichet 2 | CONSULTATION Setif-Alger : 4 places libres
+[2026-11-28 17:56:20.258] Agence 2 | Guichet 2 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.258] Agence 1 | Guichet 1 | CONSULTATION Setif-Alger : 4 places libres
+[2026-11-28 17:56:20.258] Agence 2 | Guichet 1 | CONSULTATION Alger-Constantine : 3 places libres
+[2026-11-28 17:56:20.258] Agence 2 | Guichet 3 | CONSULTATION Setif-Alger : 4 places libres
+[2026-11-28 17:56:20.258] Agence 1 | Guichet 2 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.258] Agence 3 | Guichet 3 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.258] Agence 3 | Guichet 4 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.258] Agence 3 | Guichet 2 | CONSULTATION Alger-Constantine : 3 places libres
+[2026-11-28 17:56:20.258] Agence 3 | Guichet 1 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.258] Agence 1 | Guichet 1 | CONSULTATION Bejaia-Setif : 0 places libres
+[2026-11-28 17:56:20.258] Agence 2 | Guichet 1 | CONSULTATION Alger-Bejaia : 5 places libres
+[2026-11-28 17:56:20.258] Agence 2 | Guichet 4 | ANNULATION client 2010, Constantine-Bejaia : OK place 8 liberee
+[2026-11-28 17:56:20.258] Agence 3 | Guichet 4 | ANNULATION client 3015, Setif-Alger : OK place 10 liberee
+[2026-11-28 17:56:20.258] Agence 2 | Guichet 1 | CONSULTATION Alger-Bejaia : 5 places libres
+[2026-11-28 17:56:20.258] Agence 2 | Guichet 4 | CONSULTATION Alger-Bejaia : 5 places libres
+[2026-11-28 17:56:20.258] Agence 3 | Guichet 1 | CONSULTATION Setif-Alger : 5 places libres
+[2026-11-28 17:56:20.258] Agence 3 | Guichet 4 | CONSULTATION Alger-Constantine : 3 places libres
+[2026-11-28 17:56:20.258] Agence 2 | Guichet 3 | ANNULATION client 2014, Bejaia-Setif : OK place 5 liberee
+[2026-11-28 17:56:20.258] Agence 1 | Guichet 2 | ANNULATION client 1003, Constantine-Bejaia : OK place 1 liberee
+[2026-11-28 17:56:20.258] Agence 3 | Guichet 4 | CONSULTATION Setif-Alger : 5 places libres
+[2026-11-28 17:56:20.258] Agence 1 | Guichet 2 | CONSULTATION Alger-Constantine : 3 places libres
+[2026-11-28 17:56:20.258] Agence 1 | Guichet 1 | CONSULTATION Bejaia-Setif : 1 places libres
+[2026-11-28 17:56:20.258] Agence 3 | Guichet 1 | CONSULTATION Constantine-Bejaia : 4 places libres
+[2026-11-28 17:56:20.258] Agence 2 | Guichet 4 | CONSULTATION Constantine-Bejaia : 4 places libres
+[2026-11-28 17:56:20.258] Agence 3 | Guichet 3 | CONSULTATION Constantine-Bejaia : 4 places libres
+[2026-11-28 17:56:20.258] Agence 2 | Guichet 2 | CONSULTATION Constantine-Bejaia : 4 places libres
+[2026-11-28 17:56:20.258] Agence 2 | Guichet 1 | ANNULATION client 2007, Alger-Bejaia : OK place 2 liberee
+[2026-11-28 17:56:20.258] Agence 3 | Guichet 2 | CONSULTATION Constantine-Bejaia : 4 places libres
+[2026-11-28 17:56:20.258] Agence 1 | Guichet 3 | CONSULTATION Constantine-Bejaia : 4 places libres
+[2026-11-28 17:56:20.258] Agence 1 | Guichet 4 | CONSULTATION Constantine-Bejaia : 4 places libres
+[2026-11-28 17:56:20.259] Agence 3 | Guichet 2 | CONSULTATION Bejaia-Setif : 1 places libres
+[2026-11-28 17:56:20.259] Agence 2 | Guichet 1 | CONSULTATION Bejaia-Setif : 1 places libres
+[2026-11-28 17:56:20.259] Agence 2 | Guichet 3 | ALLER-RETOUR client 2505, Setif-Alger / Constantine-Bejaia : OK
+[2026-11-28 17:56:20.259] Agence 3 | Guichet 1 | ANNULATION client 3013, Alger-Bejaia : OK place 9 liberee
+[2026-11-28 17:56:20.259] Agence 3 | Guichet 2 | CONSULTATION Alger-Constantine : 3 places libres
+[2026-11-28 17:56:20.259] Agence 3 | Guichet 4 | CONSULTATION Alger-Bejaia : 7 places libres
+[2026-11-28 17:56:20.259] Agence 2 | Guichet 4 | CONSULTATION Alger-Bejaia : 7 places libres
+[2026-11-28 17:56:20.259] Agence 2 | Guichet 2 | CONSULTATION Alger-Bejaia : 7 places libres
+[2026-11-28 17:56:20.259] Agence 1 | Guichet 3 | CONSULTATION Alger-Bejaia : 7 places libres
+[2026-11-28 17:56:20.259] Agence 1 | Guichet 3 | CONSULTATION Alger-Bejaia : 7 places libres
+[2026-11-28 17:56:20.259] Agence 1 | Guichet 2 | ANNULATION client 1007, Setif-Alger : OK place 5 liberee
+[2026-11-28 17:56:20.259] Agence 3 | Guichet 4 | CONSULTATION Alger-Bejaia : 7 places libres
+[2026-11-28 17:56:20.259] Agence 3 | Guichet 2 | CONSULTATION Setif-Alger : 5 places libres
+[2026-11-28 17:56:20.259] Agence 3 | Guichet 1 | CONSULTATION Setif-Alger : 5 places libres
+[2026-11-28 17:56:20.259] Agence 1 | Guichet 1 | CONSULTATION Setif-Alger : 5 places libres
+[2026-11-28 17:56:20.259] Agence 1 | Guichet 2 | CONSULTATION Setif-Alger : 5 places libres
+[2026-11-28 17:56:20.259] Agence 1 | Guichet 3 | CONSULTATION Bejaia-Setif : 1 places libres
+[2026-11-28 17:56:20.259] Agence 1 | Guichet 4 | CONSULTATION Setif-Alger : 5 places libres
+[2026-11-28 17:56:20.259] Agence 3 | Guichet 3 | CONSULTATION Setif-Alger : 5 places libres
+[2026-11-28 17:56:20.259] Agence 3 | Guichet 4 | CONSULTATION Setif-Alger : 5 places libres
+[2026-11-28 17:56:20.259] Agence 1 | Guichet 4 | CONSULTATION Bejaia-Setif : 1 places libres
+[2026-11-28 17:56:20.259] Agence 1 | Guichet 3 | CONSULTATION Bejaia-Setif : 1 places libres
+[2026-11-28 17:56:20.259] Agence 3 | Guichet 3 | CONSULTATION Setif-Alger : 5 places libres
+[2026-11-28 17:56:20.259] Agence 1 | Guichet 2 | CONSULTATION Constantine-Bejaia : 3 places libres
+[2026-11-28 17:56:20.259] Agence 3 | Guichet 4 | CONSULTATION Constantine-Bejaia : 3 places libres
+[2026-11-28 17:56:20.259] Agence 3 | Guichet 1 | CONSULTATION Constantine-Bejaia : 3 places libres
+[2026-11-28 17:56:20.259] Agence 1 | Guichet 1 | CONSULTATION Setif-Alger : 5 places libres
+[2026-11-28 17:56:20.260] Agence 3 | Guichet 1 | CONSULTATION Bejaia-Setif : 1 places libres
+[2026-11-28 17:56:20.260] Agence 3 | Guichet 3 | CONSULTATION Constantine-Bejaia : 3 places libres
+[2026-11-28 17:56:20.260] Agence 3 | Guichet 2 | ALLER-RETOUR client 3505, Alger-Constantine / Alger-Bejaia : OK
+[2026-11-28 17:56:20.260] Agence 1 | Guichet 3 | CONSULTATION Setif-Alger : 5 places libres
+[2026-11-28 17:56:20.260] Agence 3 | Guichet 3 | CONSULTATION Alger-Constantine : 2 places libres
+[2026-11-28 17:56:20.260] Agence 3 | Guichet 2 | CONSULTATION Bejaia-Setif : 1 places libres
+[2026-11-28 17:56:20.260] Agence 1 | Guichet 4 | ALLER-RETOUR client 1506, Setif-Alger / Alger-Bejaia : OK
+[2026-11-28 17:56:20.260] Agence 3 | Guichet 1 | ANNULATION client 3007, Bejaia-Setif : OK place 3 liberee
+[2026-11-28 17:56:20.260] Agence 3 | Guichet 4 | ANNULATION client 3005, Alger-Bejaia : OK place 4 liberee
